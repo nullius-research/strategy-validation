@@ -1,0 +1,16 @@
+ok    same minute stop and target -> stop
+ok    entry minute ignores target
+ok    gap through stop fills at open 96
+ok    short target at 98
+ok    no hit -> eod at last close
+ok    strategy 4 (fill at level): one long at 101, target 105 (2 x 2)
+ok    strategy 4 (fill at level): mirror short at 101 stopped at 103 (-2)
+ok    strategy 4 (fill at minute close): long at 101.1, target 105.1, mirror stopped at 103.2
+ok    strategy 4: both sides in one minute -> long (open nearer the high), stopped at 99 in that minute
+ok    bars: same bar stop and target -> stop
+ok    bars: no hit -> end of data
+ok    ema matches loop
+ok    rsi within 0..100
+ok    supertrend gives directions and some flips
+ok    supertrend line below close when bullish
+SELFTEST PASSED

@@ -1,0 +1,3 @@
+strategy  4 (USTEC): trades per set 1925 (min 1925), mean gross +0.33049, mean net -1.16951, mean percentile 72.7, above 95: 1 of 24, FAILED (42 s)
+   percentiles: 35 81 72 75 64 96 84 70 87 95 47 88 71 74 89 64 95 29 94 84 92 53 92 16
+NOISE CHECK FAILED

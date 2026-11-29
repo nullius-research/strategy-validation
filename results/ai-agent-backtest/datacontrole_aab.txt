@@ -1,0 +1,106 @@
+
+=== US500 M1  (US500_M1_201208060000_202611272014.csv)
+sha256 81465bcec5d1e54c3ffbd70bfd2051b56781459e927f559daf63d4142aef266f
+rows 3309093, first 2012-08-06 00:00:00, last 2026-11-27 20:14:00 (server time)
+duplicate times 0, out of order 0
+empty values 0
+OHLC inconsistent rows 0
+bars with tick volume 0: 1691
+RTH sessions (09:30-16:00 NY) from 2017-01-01: 2556 days with RTH minutes, 2333 with >= 90% of 390 minutes
+  2017: days 257, complete 126, incomplete 131, median minutes 348
+  2018: days 258, complete 240, incomplete 18, median minutes 390
+  2019: days 258, complete 248, incomplete 10, median minutes 390
+  2020: days 259, complete 250, incomplete 9, median minutes 390
+  2021: days 258, complete 250, incomplete 8, median minutes 390
+  2022: days 258, complete 250, incomplete 8, median minutes 390
+  2023: days 257, complete 247, incomplete 10, median minutes 390
+  2024: days 259, complete 249, incomplete 10, median minutes 390
+  2025: days 257, complete 247, incomplete 10, median minutes 390
+  2026: days 235, complete 226, incomplete 9, median minutes 390
+  incomplete days from 2026-08-01: 2026-09-07 (210), 2026-11-26 (210), 2026-11-27 (225)
+spread column in RTH: zero share 0.173; first day with spread > 0: 2018-12-13
+open jump (tick volume 16:30-16:59 / 16:00-16:29), median per year: 2017 4.05, 2018 3.07, 2019 4.57, 2020 3.85, 2021 3.86, 2022 2.89, 2023 2.91, 2024 3.20, 2025 3.15, 2026 2.50
+
+=== USTEC M1  (USTEC_M1_201208060000_202611272014.csv)
+sha256 bad840e9278032715b876f6d799089a01d948665ab5d1ad771a8a81e60ea0ea0
+rows 3394644, first 2012-08-06 00:00:00, last 2026-11-27 20:14:00 (server time)
+duplicate times 0, out of order 0
+empty values 0
+OHLC inconsistent rows 0
+bars with tick volume 0: 0
+RTH sessions (09:30-16:00 NY) from 2017-01-01: 2557 days with RTH minutes, 2399 with >= 90% of 390 minutes
+  2017: days 257, complete 186, incomplete 71, median minutes 390
+  2018: days 258, complete 246, incomplete 12, median minutes 390
+  2019: days 258, complete 248, incomplete 10, median minutes 390
+  2020: days 259, complete 250, incomplete 9, median minutes 390
+  2021: days 258, complete 250, incomplete 8, median minutes 390
+  2022: days 258, complete 250, incomplete 8, median minutes 390
+  2023: days 257, complete 247, incomplete 10, median minutes 390
+  2024: days 259, complete 249, incomplete 10, median minutes 390
+  2025: days 258, complete 247, incomplete 11, median minutes 390
+  2026: days 235, complete 226, incomplete 9, median minutes 390
+  incomplete days from 2026-08-01: 2026-09-07 (210), 2026-11-26 (210), 2026-11-27 (225)
+spread column in RTH: zero share 0.011; first day with spread > 0: 2017-05-10
+open jump (tick volume 16:30-16:59 / 16:00-16:29), median per year: 2017 5.81, 2018 3.47, 2019 3.63, 2020 3.10, 2021 2.45, 2022 1.71, 2023 2.03, 2024 2.05, 2025 1.69, 2026 1.26
+
+=== EURUSD H1  (EURUSD_H1_199001020000_202611272300.csv)
+sha256 293b9c90507bee3a911ef5de89b4f98e582b5f0a49c76068955dfc52902d28fc
+rows 175635, first 1990-01-02 00:00:00, last 2026-11-27 23:00:00 (server time)
+duplicate times 0, out of order 0
+empty values 0
+OHLC inconsistent rows 0
+bars with tick volume 0: 0
+from 2014-06-01: bars 77652, gaps larger than one bar on Mon-Thu: 21
+  after 2014-06-30 23:00:00: 1500 minutes
+  after 2014-12-24 19:00:00: 2280 minutes
+  after 2014-12-31 19:00:00: 2280 minutes
+  after 2015-12-24 18:00:00: 4680 minutes
+  after 2015-12-31 20:00:00: 4560 minutes
+  after 2016-03-22 15:00:00: 120 minutes
+  after 2016-03-23 17:00:00: 180 minutes
+  after 2016-10-13 15:00:00: 120 minutes
+bars per year: 2014 3584, 2015 6195, 2016 6227, 2017 6214, 2018 6211, 2019 6210, 2020 6233, 2021 6228, 2022 6215, 2023 6216, 2024 6240, 2025 6216, 2026 5663
+
+=== XAUUSD H1  (XAUUSD_H1_199804220000_202611272100.csv)
+sha256 71ad5f2494cfab92c763eb0416b89ba53330efecd54f996b3037b6880804891c
+rows 69177, first 1998-04-22 00:00:00, last 2026-11-27 21:00:00 (server time)
+duplicate times 0, out of order 0
+empty values 0
+OHLC inconsistent rows 0
+bars with tick volume 0: 0
+from 2017-01-01: bars 58577, gaps larger than one bar on Mon-Thu: 2055
+  after 2017-01-03 23:00:00: 120 minutes
+  after 2017-01-04 23:00:00: 120 minutes
+  after 2017-01-05 23:00:00: 120 minutes
+  after 2017-01-09 23:00:00: 120 minutes
+  after 2017-01-10 23:00:00: 120 minutes
+  after 2017-01-11 23:00:00: 120 minutes
+  after 2017-01-12 23:00:00: 120 minutes
+  after 2017-01-16 19:00:00: 360 minutes
+bars per year: 2017 5887, 2018 5909, 2019 5905, 2020 5926, 2021 5904, 2022 5917, 2023 5894, 2024 5938, 2025 5913, 2026 5384
+
+=== XAUUSD M30  (XAUUSD_M30_199804220000_202611272130.csv)
+sha256 a0069849b862f0eb3999fd49793b91ac5f9f39e13a42eadc108adb42d08234c5
+rows 126183, first 1998-04-22 00:00:00, last 2026-11-27 21:30:00 (server time)
+duplicate times 0, out of order 0
+empty values 0
+OHLC inconsistent rows 0
+bars with tick volume 0: 0
+from 2017-01-01: bars 115583, gaps larger than one bar on Mon-Thu: 3225
+  after 2017-01-03 01:00:00: 60 minutes
+  after 2017-01-03 02:00:00: 60 minutes
+  after 2017-01-03 03:00:00: 60 minutes
+  after 2017-01-03 04:00:00: 60 minutes
+  after 2017-01-03 05:00:00: 60 minutes
+  after 2017-01-03 06:00:00: 60 minutes
+  after 2017-01-03 07:00:00: 60 minutes
+  after 2017-01-03 08:00:00: 60 minutes
+bars per year: 2017 10252, 2018 11810, 2019 11806, 2020 11850, 2021 11805, 2022 11829, 2023 11782, 2024 11869, 2025 11820, 2026 10760
+
+=== XAUUSD H1 against H1 built from M30 (from 2017-05-01)
+H1 bars 56675, hours in M30 56675, matched 56675; H1 hours without M30 0
+  open equal: 1.0000
+  high equal: 1.0000
+  low equal: 1.0000
+  close equal: 1.0000
+  hours built from one M30 bar only: 50

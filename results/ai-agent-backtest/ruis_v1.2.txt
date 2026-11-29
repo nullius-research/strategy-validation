@@ -1,0 +1,19 @@
+strategy  1 (US500): trades per set 1624 (min 1598), mean gross +0.04096, mean net -1.45904, mean percentile 45.4, above 95: 1 of 24, PASSED (13 s)
+   percentiles: 54 64 31 2 40 20 20 67 37 42 97 70 90 14 18 65 65 62 94 35 7 60 33 2
+strategy  2 (US500): trades per set 8449 (min 8252), mean gross -0.05748, mean net -1.55748, mean percentile 41.2, above 95: 1 of 24, PASSED (58 s)
+   percentiles: 66 11 3 6 39 12 94 32 43 62 21 46 7 40 77 15 87 95 58 3 16 94 24 35
+strategy  3 (USTEC): trades per set 75 (min 57), mean gross -0.29807, mean net -1.79807, mean percentile 44.4, above 95: 1 of 24, PASSED (17 s)
+   percentiles: 61 27 40 41 77 23 39 61 33 78 49 2 38 83 31 91 33 19 35 58 99 33 10 5
+strategy  4 (USTEC): trades per set 1920 (min 1915), mean gross +0.34791, mean net -1.15209, mean percentile 74.0, above 95: 3 of 24, FAILED (43 s)
+   percentiles: 36 83 73 76 67 96 85 71 89 95 48 89 72 76 91 64 95 32 94 85 93 57 93 17
+strategy  6 (EURUSD): trades per set 717 (min 679), mean gross +0.00006, mean net -0.00006, mean percentile 52.5, above 95: 3 of 24, PASSED (7 s)
+   percentiles: 25 33 20 92 100 98 47 88 58 29 43 75 22 87 38 3 98 13 79 51 21 58 79 2
+strategy  7 (XAUUSD): trades per set 1694 (min 1647), mean gross +0.06866, mean net -0.33134, mean percentile 46.9, above 95: 4 of 24, FAILED (6 s)
+   percentiles: 14 20 20 27 92 55 0 3 23 28 19 96 99 36 36 72 91 7 38 8 97 67 82 96
+strategy  8 (XAUUSD): trades per set 562 (min 533), mean gross +0.00355, mean net -0.39645, mean percentile 42.8, above 95: 3 of 24, PASSED (3 s)
+   percentiles: 34 49 32 99 41 59 99 4 9 3 14 18 27 8 89 42 95 44 13 60 8 86 57 35
+strategy  9 (BTCUSDT): trades per set 260 (min 241), mean gross -0.00001, mean net -0.12001, mean percentile 46.5, above 95: 3 of 24, PASSED (1 s)
+   percentiles: 13 4 98 71 31 46 36 17 26 80 55 10 54 96 51 96 52 37 12 43 45 75 46 22
+strategy 10 (BTCUSDT): trades per set 117 (min 94), mean gross -0.25340, mean net -0.37340, mean percentile 38.5, above 95: 0 of 24, PASSED (1 s)
+   percentiles: 13 17 41 4 80 56 26 41 77 47 0 23 83 65 82 24 83 4 23 7 26 15 69 16
+NOISE CHECK FAILED

@@ -1,0 +1,8 @@
+== strategy 2: agent's list 50 trades (2026-11-06 to 2026-11-27), ours in those days
+   our trades on those days: 47; agent's: 50
+   same entry bar: 30 of 50; same entry, direction and exit bar: 28
+   our trades without a match on those days: 17
+== strategy 4: agent's list 50 trades (2026-09-11 to 2026-11-27), ours in those days
+   our trades on those days: 49; agent's: 50
+   same entry bar: 48 of 50; same entry, direction and exit bar: 41
+   our trades without a match on those days: 1
