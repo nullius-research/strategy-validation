@@ -1,0 +1,29 @@
+set  1: trades  661  win  59.9%  PF  1.04  mean +0.040%  NullA med -0.006% (trades 659)  pctA  70.7  NullB med -0.003%  pctB  67.8
+set  2: trades  661  win  59.0%  PF  0.97  mean -0.025%  NullA med -0.016% (trades 662)  pctA  46.4  NullB med -0.011%  pctB  44.1
+set  3: trades  633  win  64.5%  PF  1.20  mean +0.168%  NullA med +0.083% (trades 635)  pctA  82.7  NullB med +0.073%  pctB  85.5
+set  4: trades  618  win  63.4%  PF  0.99  mean -0.014%  NullA med +0.032% (trades 618)  pctA  30.1  NullB med +0.068%  pctB  18.9
+set  5: trades  598  win  64.5%  PF  1.21  mean +0.170%  NullA med +0.099% (trades 597)  pctA  79.1  NullB med +0.070%  pctB  84.8
+set  6: trades  610  win  58.7%  PF  0.88  mean -0.117%  NullA med +0.001% (trades 607)  pctA  10.2  NullB med +0.023%  pctB   7.5
+set  7: trades  624  win  60.1%  PF  0.95  mean -0.047%  NullA med -0.005% (trades 623)  pctA  33.4  NullB med +0.033%  pctB  21.1
+set  8: trades  635  win  57.8%  PF  0.97  mean -0.027%  NullA med +0.068% (trades 635)  pctA  12.9  NullB med +0.092%  pctB  10.3
+set  9: trades  631  win  62.6%  PF  1.27  mean +0.215%  NullA med +0.117% (trades 632)  pctA  87.5  NullB med +0.126%  pctB  84.3
+set 10: trades  634  win  61.5%  PF  1.23  mean +0.183%  NullA med +0.125% (trades 635)  pctA  73.5  NullB med +0.119%  pctB  74.5
+set 11: trades  647  win  60.1%  PF  1.02  mean +0.014%  NullA med +0.023% (trades 649)  pctA  45.9  NullB med +0.022%  pctB  46.6
+set 12: trades  647  win  61.8%  PF  1.03  mean +0.030%  NullA med +0.005% (trades 646)  pctA  60.1  NullB med -0.001%  pctB  62.5
+set 13: trades  595  win  58.0%  PF  0.98  mean -0.015%  NullA med +0.107% (trades 595)  pctA   9.0  NullB med +0.119%  pctB   8.2
+set 14: trades  589  win  65.0%  PF  1.35  mean +0.266%  NullA med +0.165% (trades 588)  pctA  87.9  NullB med +0.116%  pctB  93.8
+set 15: trades  578  win  63.0%  PF  1.10  mean +0.084%  NullA med +0.132% (trades 579)  pctA  29.9  NullB med +0.115%  pctB  37.3
+set 16: trades  601  win  59.4%  PF  0.87  mean -0.135%  NullA med +0.036% (trades 597)  pctA   3.1  NullB med +0.082%  pctB   1.2
+set 17: trades  605  win  64.6%  PF  1.17  mean +0.138%  NullA med +0.128% (trades 602)  pctA  55.0  NullB med +0.121%  pctB  55.9
+set 18: trades  615  win  62.0%  PF  1.07  mean +0.064%  NullA med +0.077% (trades 619)  pctA  43.2  NullB med +0.095%  pctB  38.0
+set 19: trades  631  win  62.3%  PF  1.30  mean +0.221%  NullA med +0.124% (trades 632)  pctA  88.0  NullB med +0.096%  pctB  91.4
+set 20: trades  592  win  62.2%  PF  1.03  mean +0.027%  NullA med +0.095% (trades 591)  pctA  23.4  NullB med +0.114%  pctB  18.1
+set 21: trades  645  win  62.8%  PF  1.05  mean +0.045%  NullA med +0.059% (trades 653)  pctA  44.8  NullB med +0.074%  pctB  37.4
+set 22: trades  627  win  64.0%  PF  1.12  mean +0.098%  NullA med +0.055% (trades 627)  pctA  67.5  NullB med +0.070%  pctB  61.4
+set 23: trades  638  win  64.1%  PF  1.34  mean +0.264%  NullA med +0.077% (trades 638)  pctA  98.9  NullB med +0.030%  pctB  99.5
+set 24: trades  637  win  64.7%  PF  1.28  mean +0.205%  NullA med +0.123% (trades 632)  pctA  84.8  NullB med +0.086%  pctB  90.5
+
+mean trades 623  mean win rate 61.9% (range 57.8-65.0)
+pctA mean 52.8  above 95: 1 of 24   (threshold: mean 35-65, at most 2 above 95; decisive)
+pctB mean 51.7  above 95: 1 of 24   (same threshold; supplementary, dropped from run 01 if outside)
+NOISE CHECK Null A PASSED | Null B PASSED

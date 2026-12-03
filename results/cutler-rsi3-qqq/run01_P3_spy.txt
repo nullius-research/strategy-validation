@@ -1,0 +1,9 @@
+test U v1.0 | data 1993-01-29 to 2026-11-27 (8516 days, close); period 1993-01-29 to 2026-11-27; signals from 1993-02-03; signal level; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days 8513  RSI3<10 days 1169  signals 1169  dropped in trade 468  trades 701  open at end 0
+win rate 63.3% (59.7-66.8), gross 63.3%
+mean net +0.239% (+0.122 to +0.357)
+PF net 1.58 (1.25-2.00), gross 1.64
+worst trade -8.22%  best trade +9.05%  lowest daily low -22.00%  mean duration 1.70 days  time in market 14.0%  drawdown at $100k 30,882
+buy and hold 1993-01-29 to 2026-11-27: +1556.4%  (open of first day to last close)
+Null A (sequential, same exit; p 0.08819, mean trades 699.2) 5/50/95: +0.016 / +0.095 / +0.175%  -> percentile 99.8  (runs >= rule: 18 of 10000)
+Null B (shuffled durations) 5/50/95: -0.040 / +0.047 / +0.130%  -> percentile 100.0  (runs with fewer trades: 0)

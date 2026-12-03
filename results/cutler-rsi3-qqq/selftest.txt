@@ -1,0 +1,18 @@
+  ok  Cutler RSI 50
+  ok  Cutler RSI 0 and warm-up
+  ok  Cutler RSI 100
+  ok  Cutler RSI mixed
+  ok  Cutler RSI window 3
+  ok  signal level (< 10, 10 itself not)
+  ok  signal cross
+  ok  exit K2 A: up close on entry day
+  ok  exit K2 B: from the day after entry
+  ok  equal close does not exit
+  ok  open at end
+  ok  rule trades [(4, np.int64(6), False), (np.int64(6), np.int64(9), False)] dropped 2
+  ok  return open to open minus costs
+  ok  open trade closed at last close
+  ok  lowest low during trade
+  ok  Null A prob 1 = rule on every day
+  ok  Null B durations and no overlap
+SELFTEST PASSED (17 checks)

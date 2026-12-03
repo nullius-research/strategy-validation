@@ -117,6 +117,7 @@ Trade logs and summaries per test, so every number we publish can be checked.
 | Previous-day sweep with a 1-hour trend filter (London and New York morning windows, hold to 16:00 New York), Nasdaq 100 5 minutes, 2020-2026 decisive, 139 trades; 15 minutes and 2017-2019 supplementary | [`results/prev-day-sweep`](results/prev-day-sweep/) |
 | RSI(3) + 100-day EMA + 10-day rolling VWAP pullback, QQQ daily, 1999-2026 decisive, 216 trades; SPY 1993-2026 supplementary | [`results/qqq-rsi3-vwap`](results/qqq-rsi3-vwap/) |
 | Nine strategies written and backtested by an AI coding agent in a charting platform (ten prompts, five markets: S&P 500 and Nasdaq 100 5 minutes, EURUSD and gold 1 hour, Bitcoin 4 hours), measured on the years before each backtest window | [`results/ai-agent-backtest`](results/ai-agent-backtest/) |
+| Cutler RSI(3) below 10, sell at the open after the first higher close, QQQ daily, 1999-2026 decisive, 573 trades; SPY 1993-2026 supplementary | [`results/cutler-rsi3-qqq`](results/cutler-rsi3-qqq/) |
 
 ## Licence
 

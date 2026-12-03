@@ -1,0 +1,14 @@
+QQQ_yahoo_D1_19990310_20261127.csv: columns ['date', 'open', 'high', 'low', 'close', 'adjclose', 'volume']
+  rows 6974, first 1999-03-10, last 2026-11-27, sorted True, duplicates 0
+  rows with missing OHLC 0 []
+  open outside [low, high]: 0; close outside: 0; high < low: 0
+  non-positive prices 0; zero-range days 0
+  calendar gaps > 4 days: 3 [('2001-09-10', '2001-09-17', 7), ('2006-12-29', '2007-01-03', 5), ('2012-10-26', '2012-10-31', 5)]
+  zero-volume days 0
+SPY_yahoo_D1_19930129_20261127.csv: columns ['date', 'open', 'high', 'low', 'close', 'adjclose', 'volume']
+  rows 8516, first 1993-01-29, last 2026-11-27, sorted True, duplicates 0
+  rows with missing OHLC 0 []
+  open outside [low, high]: 0; close outside: 0; high < low: 0
+  non-positive prices 0; zero-range days 0
+  calendar gaps > 4 days: 3 [('2001-09-10', '2001-09-17', 7), ('2006-12-29', '2007-01-03', 5), ('2012-10-26', '2012-10-31', 5)]
+  zero-volume days 0
