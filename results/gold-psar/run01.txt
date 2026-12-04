@@ -1,0 +1,53 @@
+file SHA-256 c7d40c32a3d53f7ccfcc199b51d910daccaeafc2e6f996a0a9e1925aa684d7d2 (matches the hypothesis)
+rows 125452, first 1998-04-22 00:00:00, last 2026-11-05 22:00:00, duplicates 0, non-30-min 0, usable start 2017-05-01
+H4 bars 14732; M30 per H4 bar: {1: 15, 2: 15, 3: 27, 4: 6, 5: 5, 6: 2458, 7: 2, 8: 12204}
+H4 block start hours: {1: 2458, 4: 2458, 8: 2458, 12: 2457, 16: 2458, 20: 2442, 21: 1}
+warm-up ends 2017-05-23; P0 H4 bars 11521, P1 H4 bars 3087, after P1 24
+
+######## DECISIVE: P1 (1 Nov 2024 to 31 Oct 2026), K1-B, Null A ########
+
+== P1 decisive
+  CONTROL FIRST. Null A (decisive) 5/50/95 -0.038 / +0.061 / +0.163 (null trades median 286)
+  Null B (twins) 5/50/95 -0.009 / +0.106 / +0.221 (twin trades median 209)
+  flips 256, during open trade 0, start risk under 1.00 USD 0
+  trades 256, long share 50.0%, still open at end 0, reached the 3R target 17
+  win rate (net R > 0) 38.3%  (95% 32.5 to 44.4); avg win +1.246R, avg loss -0.631R
+  mean net R +0.087  (day bootstrap 95% -0.043 to +0.226)   PF 1.22
+  costs 0 / 0.40 / 0.80 USD: +0.097 / +0.087 / +0.077   median start risk 54.65 USD
+  at fixed $1,000 risk on $100,000: +22,292 USD; max drawdown 10.0% (13.3R); worst day -2.34%; months positive 16 of 25
+  longest losing run 8, longest winning run 3
+  -> percentile vs Null A 66.2; vs Null B 39.9
+  challenge (both phases), 257 possible start days 2024-11-01 to 2025-10-30: passed 49.1% (95% 46.0 to 52.2), failed on daily loss 0.0%, on max loss 7.0%, not finished 43.9%, median days to pass 301
+  C5 Null A in the same challenge: passed 42.4%, failed 29.1%, not finished 28.5%
+
+######## SUPPLEMENTARY ########
+
+== P0 supplementary (usable start to 31 Oct 2024)
+  CONTROL FIRST. Null A (decisive) 5/50/95 -0.057 / -0.008 / +0.043 (null trades median 1041)
+  Null B (twins) 5/50/95 -0.095 / -0.042 / +0.012 (twin trades median 785)
+  flips 969, during open trade 0, start risk under 1.00 USD 0
+  trades 969, long share 49.9%, still open at end 0, reached the 3R target 64
+  win rate (net R > 0) 35.6%  (95% 32.7 to 38.7); avg win +1.141R, avg loss -0.672R
+  mean net R -0.026  (day bootstrap 95% -0.094 to +0.041)   PF 0.94
+  costs 0 / 0.40 / 0.80 USD: +0.006 / -0.026 / -0.059   median start risk 16.47 USD
+  at fixed $1,000 risk on $100,000: -25,662 USD; max drawdown 35.2% (37.1R); worst day -2.87%; months positive 42 of 91
+  longest losing run 17, longest winning run 7
+  -> percentile vs Null A 26.9; vs Null B 68.1
+
+== K1-A (stop and reverse inside the bar), P1, supplementary: trades 256, win 42.6%, mean net R +0.135, PF 1.36, targets 18, +34,647 USD, max drawdown 8.5%, dropped 0, busy 0
+
+== P3 per year, by entry year (P0 and P1 trades)
+  2017: trades   82, win  35.4%, mean net R -0.082, PF 0.82
+  2018: trades  134, win  37.3%, mean net R -0.040, PF 0.91
+  2019: trades  122, win  35.2%, mean net R +0.035, PF 1.08
+  2020: trades  128, win  35.9%, mean net R -0.008, PF 0.98
+  2021: trades  126, win  37.3%, mean net R -0.022, PF 0.95
+  2022: trades  140, win  32.9%, mean net R -0.079, PF 0.82
+  2023: trades  125, win  36.0%, mean net R +0.024, PF 1.06
+  2024: trades  131, win  36.6%, mean net R -0.001, PF 1.00
+  2025: trades  129, win  39.5%, mean net R +0.126, PF 1.32
+  2026: trades  108, win  35.2%, mean net R +0.001, PF 1.00
+
+== challenge with start days over the whole usable period (2017-05-23 to 2025-10-30), supplementary: passed 16.0%, failed daily 0.0%, max 41.7%, not finished 42.3%, median days 272
+
+== Claim next to the measurement (C3, descriptive): 256 trades, 45% won, max drawdown 4.1%, worst day -4%, 28 targets, +$61,176, 17 of 24 months; challenge 92% passed, 2.4% failed, 5.8% not finished, median 164 days

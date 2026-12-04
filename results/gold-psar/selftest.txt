@@ -1,0 +1,16 @@
+H4 bars equal M30 aggregates: True; M30 per H4 bar [8]
+SAR numba vs plain implementation: dots equal True, reversals equal True (294 reversals on 3120 bars)
+SAR vs TA-Lib from bar 27: max abs diff 1.14e-13, bars differing > 1e-6: 0 of 3093
+stop never inside the two previous bars: True; flip == touch of the stop: True
+walk_trail long entry 100, target 106, dot 99/99/100/102:  (3, 106.0, 1, 1)  expected (3, 106.0, 1, 1): target in bar 3 (high 106.5), dot 102 not touched (low 103)
+walk_trail same, dot 101 in bar 2:  (2, 101.0, 1, 0)  expected (2, 101.0, 1, 0): low 100.5 touches 101
+walk_trail stop and target in one bar:  (1, 99.0, 1, 0)  expected (1, 99.0, 1, 0)
+walk_trail gap below the dot:  (1, 98.5, 1, 0)  expected (1, 98.5, 1, 0): exit at the open
+rule: 281 trades, entry at next open in the new direction: True; no overlap: True; busy 0, dropped 2
+finished stop exits that fall in a flip bar: 259 of 259 (expected all)
+K1-A: 283 trades, entry inside the flip bar: True; at the dot or at the open: True; no overlap: True; busy 0
+walk_fresh long in a steady rise, risk 2:  (16, 108.0, 1, 1)  expected target (entry 102.0 + 6 = 108.0) reached, flag 1
+walk_fresh short in the same rise, risk 2:  (8, 104.0, 1, 0)  expected stop at 104.0 in M30 bar 8 (bars rise 0.5 per M30 bar), flag 0
+challenge 12 x +2R: (1, 8, 8)  expected (1, 8, 8)
+challenge 6 x -1R same day: (-1, 0, -1)  expected (-1, 0, -1): daily loss
+challenge 12 x -1R on 12 days: (-2, 9, -1)  expected (-2, 9, -1): equity under $90,000 in the 10th loss

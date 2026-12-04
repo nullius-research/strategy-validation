@@ -1,0 +1,5 @@
+file SHA-256 c7d40c32a3d53f7ccfcc199b51d910daccaeafc2e6f996a0a9e1925aa684d7d2 (matches the hypothesis)
+rows 125452, first 1998-04-22 00:00:00, last 2026-11-05 22:00:00, duplicates 0, non-30-min 0, usable start 2017-05-01
+H4 bars 14732; M30 per H4 bar: {1: 15, 2: 15, 3: 27, 4: 6, 5: 5, 6: 2458, 7: 2, 8: 12204}
+H4 block start hours: {1: 2458, 4: 2458, 8: 2458, 12: 2457, 16: 2458, 20: 2442, 21: 1}
+warm-up ends 2017-05-23; P0 H4 bars 11521, P1 H4 bars 3087, after P1 24

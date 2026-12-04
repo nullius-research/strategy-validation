@@ -1,0 +1,27 @@
+set  0 drift 0.00: trades  1532 (Null A median 1567)  long  50.0%  win  35.1%  mean -0.054R  pct vs Null A  75.3  vs Null B  40.5
+set  1 drift 0.08: trades  1548 (Null A median 1592)  long  49.9%  win  35.6%  mean -0.020R  pct vs Null A  54.3  vs Null B  44.5
+set  2 drift 0.00: trades  1551 (Null A median 1591)  long  50.0%  win  35.0%  mean -0.068R  pct vs Null A  11.4  vs Null B  22.1
+set  3 drift 0.08: trades  1551 (Null A median 1595)  long  50.0%  win  36.3%  mean +0.000R  pct vs Null A  51.2  vs Null B  39.5
+set  4 drift 0.00: trades  1540 (Null A median 1605)  long  50.1%  win  36.2%  mean -0.015R  pct vs Null A  70.9  vs Null B  84.1
+set  5 drift 0.08: trades  1580 (Null A median 1598)  long  49.9%  win  35.8%  mean -0.051R  pct vs Null A  33.9  vs Null B  31.4
+set  6 drift 0.00: trades  1539 (Null A median 1590)  long  50.0%  win  37.0%  mean -0.029R  pct vs Null A  54.1  vs Null B  53.3
+set  7 drift 0.08: trades  1540 (Null A median 1611)  long  50.1%  win  35.8%  mean -0.034R  pct vs Null A  58.7  vs Null B  57.0
+set  8 drift 0.00: trades  1544 (Null A median 1594)  long  50.0%  win  34.8%  mean -0.069R  pct vs Null A  48.4  vs Null B  37.2
+set  9 drift 0.08: trades  1578 (Null A median 1608)  long  50.0%  win  34.0%  mean -0.094R  pct vs Null A   4.1  vs Null B   3.1
+set 10 drift 0.00: trades  1555 (Null A median 1601)  long  50.0%  win  34.9%  mean -0.052R  pct vs Null A  32.1  vs Null B  27.0
+set 11 drift 0.08: trades  1598 (Null A median 1610)  long  49.8%  win  33.2%  mean -0.077R  pct vs Null A  12.3  vs Null B  12.5
+set 12 drift 0.00: trades  1525 (Null A median 1577)  long  49.9%  win  38.3%  mean +0.022R  pct vs Null A  84.9  vs Null B  80.0
+set 13 drift 0.08: trades  1548 (Null A median 1596)  long  49.9%  win  36.4%  mean -0.027R  pct vs Null A  32.0  vs Null B  47.2
+set 14 drift 0.00: trades  1572 (Null A median 1595)  long  49.9%  win  34.3%  mean -0.042R  pct vs Null A  37.4  vs Null B  26.8
+set 15 drift 0.08: trades  1548 (Null A median 1612)  long  50.1%  win  35.7%  mean -0.053R  pct vs Null A  55.2  vs Null B  46.5
+set 16 drift 0.00: trades  1568 (Null A median 1614)  long  50.0%  win  34.6%  mean -0.088R  pct vs Null A  14.2  vs Null B  38.5
+set 17 drift 0.08: trades  1548 (Null A median 1620)  long  50.0%  win  37.4%  mean +0.007R  pct vs Null A  91.9  vs Null B  81.0
+set 18 drift 0.00: trades  1578 (Null A median 1614)  long  50.0%  win  34.9%  mean -0.079R  pct vs Null A  16.3  vs Null B  18.3
+set 19 drift 0.08: trades  1560 (Null A median 1603)  long  50.0%  win  34.4%  mean -0.039R  pct vs Null A  16.7  vs Null B  23.1
+set 20 drift 0.00: trades  1532 (Null A median 1599)  long  50.1%  win  36.7%  mean -0.037R  pct vs Null A  44.5  vs Null B  24.4
+set 21 drift 0.08: trades  1526 (Null A median 1599)  long  49.9%  win  36.3%  mean +0.001R  pct vs Null A  74.1  vs Null B  73.8
+set 22 drift 0.00: trades  1563 (Null A median 1581)  long  50.0%  win  32.8%  mean -0.100R  pct vs Null A  11.8  vs Null B  10.9
+set 23 drift 0.08: trades  1496 (Null A median 1585)  long  49.9%  win  37.3%  mean +0.017R  pct vs Null A  87.6  vs Null B  81.9
+
+mean percentile vs Null A 44.7; above 95: 0 of 24; below 5: 1
+NOISE CHECK PASSED
