@@ -1,0 +1,20 @@
+PASS hand TPO profile -> VAL 101 VAH 104 (got (np.float64(101.0), np.float64(104.0)))
+PASS flat TPO profile -> VAL 101 VAH 108 (got (np.float64(101.0), np.float64(108.0)))
+PASS TPO value area equals second implementation on 3000 random profiles (mismatches 0)
+PASS hand volume profile -> VAL 101 VAH 102 (got (np.float64(101.0), np.float64(102.0)))
+PASS scenario A: one short setup
+PASS scenario A: entry 11:00 (got 11:00)
+PASS scenario A: target 101, stop 113 (got 101.0, 113.0)
+PASS scenario A: far side reached and K2-A exits at target
+PASS scenario A: net = entry-101-0.5-2 (got 4.0000)
+PASS scenario A2: K1-A finds a setup, K1-B (close inside) does not
+PASS scenario B: open inside -> no setup
+PASS scenario C: far side touched before entry -> no trade, counted
+PASS scenario D: setup completing after 15:30 -> no trade
+PASS scenario E: long setup
+PASS scenario E: stop and target in one bar -> stop (code 2, exit 97.0, stop 97.0)
+PASS scenario E: C1 (no stop) counts the far side as reached
+PASS scenario E: K2-B (no stop) exits at the target
+PASS gap through the stop exits at the open (got 95.0, code 2)
+PASS target inside the entry bar does not count (got code 3)
+SELFTEST PASSED

@@ -119,6 +119,7 @@ Trade logs and summaries per test, so every number we publish can be checked.
 | Nine strategies written and backtested by an AI coding agent in a charting platform (ten prompts, five markets: S&P 500 and Nasdaq 100 5 minutes, EURUSD and gold 1 hour, Bitcoin 4 hours), measured on the years before each backtest window | [`results/ai-agent-backtest`](results/ai-agent-backtest/) |
 | Cutler RSI(3) below 10, sell at the open after the first higher close, QQQ daily, 1999-2026 decisive, 573 trades; SPY 1993-2026 supplementary | [`results/cutler-rsi3-qqq`](results/cutler-rsi3-qqq/) |
 | Parabolic SAR (0.02, 0.2) with a trailing stop on the dots and a 3R target, gold 4 hours, 2024-2026 decisive, 256 trades, plus a two-phase prop firm challenge (1,000 start days); 2017-2024 supplementary | [`results/gold-psar`](results/gold-psar/) |
+| Market Profile "80% rule" (open outside yesterday's value area, two 30-minute periods back inside, does price reach the other side?), Nasdaq 100 M1, 2020-2026 decisive, 451 setups; tick-volume value area, stricter variant and 2017-2019 supplementary | [`results/value-area-80`](results/value-area-80/) |
 
 ## Licence
 

@@ -1,0 +1,29 @@
+set  0: setups  361  hit  35.5%  Null A mean  35.9%  pct C2  41.5  pct bps vs Null A  30.7  | Null B mean  37.9% pct   0.0
+set  1: setups  359  hit  37.3%  Null A mean  36.3%  pct C2  70.1  pct bps vs Null A  90.2  | Null B mean  41.0% pct   0.0
+set  2: setups  375  hit  33.6%  Null A mean  35.2%  pct C2  21.3  pct bps vs Null A  18.8  | Null B mean  37.0% pct   0.0
+set  3: setups  352  hit  35.2%  Null A mean  35.2%  pct C2  48.5  pct bps vs Null A  77.0  | Null B mean  37.5% pct   0.0
+set  4: setups  304  hit  35.2%  Null A mean  34.5%  pct C2  60.7  pct bps vs Null A  78.5  | Null B mean  38.8% pct   0.0
+set  5: setups  321  hit  36.1%  Null A mean  34.5%  pct C2  77.2  pct bps vs Null A  83.8  | Null B mean  38.6% pct   0.0
+set  6: setups  338  hit  37.0%  Null A mean  36.4%  pct C2  59.7  pct bps vs Null A  73.6  | Null B mean  39.7% pct   0.0
+set  7: setups  357  hit  31.9%  Null A mean  34.6%  pct C2  10.6  pct bps vs Null A  24.2  | Null B mean  34.3% pct   0.0
+set  8: setups  331  hit  37.5%  Null A mean  36.3%  pct C2  68.6  pct bps vs Null A  30.9  | Null B mean  40.9% pct   0.0
+set  9: setups  351  hit  37.0%  Null A mean  36.6%  pct C2  59.7  pct bps vs Null A  15.3  | Null B mean  39.4% pct   0.0
+set 10: setups  357  hit  38.4%  Null A mean  35.2%  pct C2  92.6  pct bps vs Null A  77.5  | Null B mean  41.8% pct   0.0
+set 11: setups  331  hit  36.3%  Null A mean  34.4%  pct C2  81.3  pct bps vs Null A  87.1  | Null B mean  39.0% pct   0.0
+set 12: setups  346  hit  35.3%  Null A mean  34.6%  pct C2  61.0  pct bps vs Null A   3.0  | Null B mean  38.3% pct   0.0
+set 13: setups  333  hit  34.5%  Null A mean  34.0%  pct C2  61.9  pct bps vs Null A  55.5  | Null B mean  36.1% pct   0.0
+set 14: setups  318  hit  35.2%  Null A mean  34.4%  pct C2  64.6  pct bps vs Null A  63.1  | Null B mean  38.4% pct   0.0
+set 15: setups  316  hit  40.2%  Null A mean  35.7%  pct C2  96.6  pct bps vs Null A  98.0  | Null B mean  43.3% pct   0.0
+set 16: setups  343  hit  33.2%  Null A mean  34.7%  pct C2  27.2  pct bps vs Null A  28.7  | Null B mean  36.7% pct   0.0
+set 17: setups  339  hit  37.2%  Null A mean  34.9%  pct C2  85.9  pct bps vs Null A  41.4  | Null B mean  39.9% pct   0.0
+set 18: setups  330  hit  35.2%  Null A mean  36.4%  pct C2  29.6  pct bps vs Null A  50.4  | Null B mean  37.3% pct   0.0
+set 19: setups  332  hit  34.9%  Null A mean  36.1%  pct C2  29.9  pct bps vs Null A  59.6  | Null B mean  36.7% pct   0.0
+set 20: setups  329  hit  34.0%  Null A mean  33.1%  pct C2  64.7  pct bps vs Null A  49.4  | Null B mean  36.8% pct   0.0
+set 21: setups  373  hit  31.9%  Null A mean  33.5%  pct C2  21.9  pct bps vs Null A  33.8  | Null B mean  34.6% pct   0.0
+set 22: setups  346  hit  32.7%  Null A mean  34.2%  pct C2  24.1  pct bps vs Null A   2.2  | Null B mean  36.3% pct   0.0
+set 23: setups  331  hit  38.1%  Null A mean  34.0%  pct C2  96.2  pct bps vs Null A  77.0  | Null B mean  40.5% pct   0.0
+C2 vs Null A (decisive): mean percentile 56.5, above 95: 2 of 24 -> PASS
+(aanvullend) bps vs Null A: mean percentile 52.1, above 95: 1
+(aanvullend) C2 vs Null B: mean percentile 0.0, above 95: 0
+mean setups per set 340.5; share reaching the far side on noise 35.6%
+NOISE CHECK PASSED

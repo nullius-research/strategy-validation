@@ -1,0 +1,162 @@
+Test W run 01 · hypothesis v1.0 · data USTEC_M1_201208060000_202611052200.csv · null runs 10000 · seed 41
+valid sessions: total 2384, P1 1704, P0 680
+
+=== DECISIVE: TPO K1-A P1
+  counts: {'days': 1704, 'open_out': 1133, 'no_open_bar': 6, 'no_accept': 547, 'already': 135, 'setups': 451, 'no_prev_va': 0}
+  Null A (K3-A decisive): 451 twins per run, mean far-side share 33.7% (p5 30.6, p95 36.8), mean net -1.91 bps
+  Null B (same day, aanvullend): 395 setups with a candidate, mean far-side share 37.5% (p5 37.5, p95 37.5), mean net -5.30 bps
+  C2 percentile of the real far-side share vs Null A: 36.5; vs Null B: 0.0
+  (aanvullend) percentile of mean net bps K2-A vs Null A: 70.1; vs Null B: 100.0
+  TPO K1-A P1: setups 451 (long 198, short 253)
+  C1 far side reached (no stop): 149/451 = 33.0%  (95% Wilson 28.9 to 37.5)
+     long: 65/198 = 32.8% (26.7 to 39.6)
+     short: 84/253 = 33.2% (27.7 to 39.2)
+  C3 K2-A: mean net -2.72 pt = -0.56 bps (95% boot -6.20 to +5.33), win 47.2%, PF 0.92, avg win +70.62 pt, avg loss -68.37 pt, mean R -0.052
+     exits: target 139, stop 134, 16:00 178; longest losing streak 7, max drawdown -1829.8 pt, sum -1228.9 pt
+     slippage 0 pt/side: mean -0.72 pt, PF 0.98
+     slippage 1 pt/side: mean -2.72 pt, PF 0.92
+     slippage 2 pt/side: mean -4.72 pt, PF 0.87
+     no costs: mean +0.20 pt, PF 1.01
+  K2-B (no stop, aanvullend): mean net -2.65 pt = +0.18 bps (95% boot -6.60 to +6.94), win 53.7%, PF 0.94
+  median VA width 107.0 pt, median distance to target 95.3 pt, median stop distance 108.7 pt, median spread 1.00 pt
+  per year:
+     2020: setups 70, far side 34.3%, mean net K2-A +6.62 pt, PF 1.24
+     2021: setups 69, far side 34.8%, mean net K2-A -4.96 pt, PF 0.83
+     2022: setups 66, far side 37.9%, mean net K2-A -5.05 pt, PF 0.89
+     2023: setups 71, far side 35.2%, mean net K2-A +3.60 pt, PF 1.15
+     2024: setups 56, far side 25.0%, mean net K2-A -16.73 pt, PF 0.56
+     2025: setups 72, far side 41.7%, mean net K2-A +17.69 pt, PF 1.49
+     2026: setups 47, far side 14.9%, mean net K2-A -34.23 pt, PF 0.45
+
+=== aanvullend: TPO K1-A P0
+  counts: {'days': 679, 'open_out': 469, 'no_open_bar': 1, 'no_accept': 235, 'already': 40, 'setups': 194, 'no_prev_va': 0}
+  Null A (K3-A): 194 twins per run, mean far-side share 32.2% (p5 27.3, p95 37.1), mean net -4.42 bps
+  Null B (same day, aanvullend): 171 setups with a candidate, mean far-side share 34.5% (p5 34.5, p95 34.5), mean net -9.22 bps
+  C2 percentile of the real far-side share vs Null A: 27.6; vs Null B: 0.0
+  (aanvullend) percentile of mean net bps K2-A vs Null A: 24.5; vs Null B: 99.5
+  TPO K1-A P0: setups 194 (long 90, short 104)
+  C1 far side reached (no stop): 59/194 = 30.4%  (95% Wilson 24.4 to 37.2)
+     long: 28/90 = 31.1% (22.5 to 41.3)  insufficient
+     short: 31/104 = 29.8% (21.9 to 39.2)
+  C3 K2-A: mean net -4.50 pt = -6.54 bps (95% boot -13.25 to +0.16), win 40.2%, PF 0.69, avg win +24.36 pt, avg loss -23.92 pt, mean R -0.245
+     exits: target 53, stop 59, 16:00 82; longest losing streak 8, max drawdown -883.9 pt, sum -873.9 pt
+     slippage 0 pt/side: mean -2.50 pt, PF 0.81
+     slippage 1 pt/side: mean -4.50 pt, PF 0.69
+     slippage 2 pt/side: mean -6.50 pt, PF 0.58
+     no costs: mean -1.50 pt, PF 0.88
+  K2-B (no stop, aanvullend): mean net -5.54 pt = -7.99 bps (95% boot -18.54 to +1.65), win 47.9%, PF 0.69
+  median VA width 33.0 pt, median distance to target 32.9 pt, median stop distance 36.5 pt, median spread 1.00 pt
+
+=== aanvullend: TPO K1-B P1
+  counts: {'days': 1704, 'open_out': 1133, 'no_open_bar': 6, 'no_accept': 760, 'already': 96, 'setups': 277, 'no_prev_va': 0}
+  Null A (K3-A): 277 twins per run, mean far-side share 40.3% (p5 36.1, p95 44.8), mean net -2.22 bps
+  Null B (same day, aanvullend): 277 setups with a candidate, mean far-side share 42.2% (p5 42.2, p95 42.2), mean net +4.77 bps
+  C2 percentile of the real far-side share vs Null A: 77.0; vs Null B: 50.0
+  (aanvullend) percentile of mean net bps K2-A vs Null A: 97.0; vs Null B: 31.0
+  TPO K1-B P1: setups 277 (long 128, short 149)
+  C1 far side reached (no stop): 117/277 = 42.2%  (95% Wilson 36.6 to 48.1)
+     long: 52/128 = 40.6% (32.5 to 49.3)
+     short: 65/149 = 43.6% (35.9 to 51.6)
+  C3 K2-A: mean net +4.91 pt = +4.08 bps (95% boot -3.72 to +11.84), win 56.7%, PF 1.15, avg win +66.37 pt, avg loss -75.51 pt, mean R +0.017
+     exits: target 115, stop 43, 16:00 119; longest losing streak 7, max drawdown -1003.5 pt, sum +1359.5 pt
+     slippage 0 pt/side: mean +6.91 pt, PF 1.22
+     slippage 1 pt/side: mean +4.91 pt, PF 1.15
+     slippage 2 pt/side: mean +2.91 pt, PF 1.09
+     no costs: mean +7.84 pt, PF 1.25
+  K2-B (no stop, aanvullend): mean net +2.41 pt = +2.50 bps (95% boot -6.02 to +11.17), win 58.5%, PF 1.07
+  median VA width 116.0 pt, median distance to target 76.7 pt, median stop distance 132.8 pt, median spread 1.00 pt
+
+=== aanvullend: TPO K1-B P0
+  counts: {'days': 679, 'open_out': 469, 'no_open_bar': 1, 'no_accept': 316, 'already': 40, 'setups': 113, 'no_prev_va': 0}
+  TPO K1-B P0: setups 113 (long 59, short 54)
+  C1 far side reached (no stop): 39/113 = 34.5%  (95% Wilson 26.4 to 43.7)
+     long: 18/59 = 30.5% (20.3 to 43.1)  insufficient
+     short: 21/54 = 38.9% (27.0 to 52.2)  insufficient
+  C3 K2-A: mean net -4.07 pt = -5.89 bps (95% boot -15.81 to +3.99), win 48.7%, PF 0.74, avg win +23.45 pt, avg loss -30.18 pt, mean R -0.165
+     exits: target 37, stop 24, 16:00 52; longest losing streak 7, max drawdown -545.2 pt, sum -460.3 pt
+     slippage 0 pt/side: mean -2.07 pt, PF 0.86
+     slippage 1 pt/side: mean -4.07 pt, PF 0.74
+     slippage 2 pt/side: mean -6.07 pt, PF 0.63
+     no costs: mean -1.07 pt, PF 0.92
+  K2-B (no stop, aanvullend): mean net -4.08 pt = -5.80 bps (95% boot -17.87 to +5.71), win 52.2%, PF 0.75
+  median VA width 40.0 pt, median distance to target 27.3 pt, median stop distance 45.9 pt, median spread 1.00 pt
+
+=== aanvullend: VOL K1-A P1
+  counts: {'days': 1704, 'open_out': 1194, 'no_open_bar': 6, 'no_accept': 577, 'already': 181, 'setups': 436, 'no_prev_va': 0}
+  Null A (K3-A): 436 twins per run, mean far-side share 36.8% (p5 33.5, p95 40.1), mean net -2.01 bps
+  Null B (same day, aanvullend): 391 setups with a candidate, mean far-side share 39.9% (p5 39.9, p95 39.9), mean net -9.37 bps
+  C2 percentile of the real far-side share vs Null A: 52.2; vs Null B: 0.0
+  (aanvullend) percentile of mean net bps K2-A vs Null A: 57.1; vs Null B: 100.0
+  VOL K1-A P1: setups 436 (long 201, short 235)
+  C1 far side reached (no stop): 161/436 = 36.9%  (95% Wilson 32.5 to 41.6)
+     long: 71/201 = 35.3% (29.0 to 42.2)
+     short: 90/235 = 38.3% (32.3 to 44.7)
+  C3 K2-A: mean net -2.50 pt = -1.55 bps (95% boot -7.40 to +4.28), win 49.5%, PF 0.93, avg win +67.22 pt, avg loss -70.95 pt, mean R +0.362
+     exits: target 153, stop 120, 16:00 163; longest losing streak 6, max drawdown -2934.3 pt, sum -1088.8 pt
+     slippage 0 pt/side: mean -0.50 pt, PF 0.99
+     slippage 1 pt/side: mean -2.50 pt, PF 0.93
+     slippage 2 pt/side: mean -4.50 pt, PF 0.88
+     no costs: mean +0.43 pt, PF 1.01
+  K2-B (no stop, aanvullend): mean net -4.32 pt = -2.52 bps (95% boot -9.50 to +4.41), win 55.5%, PF 0.90
+  median VA width 99.5 pt, median distance to target 91.8 pt, median stop distance 110.2 pt, median spread 1.00 pt
+  VOL K1-A P1 without Apr-Nov 2026: setups 403 (long 187, short 216)
+  C1 far side reached (no stop): 152/403 = 37.7%  (95% Wilson 33.1 to 42.5)
+     long: 67/187 = 35.8% (29.3 to 42.9)
+     short: 85/216 = 39.4% (33.1 to 46.0)
+  C3 K2-A: mean net -4.13 pt = -2.20 bps (95% boot -8.30 to +3.88), win 49.6%, PF 0.88, avg win +60.92 pt, avg loss -68.22 pt, mean R -0.045
+     exits: target 145, stop 111, 16:00 147; longest losing streak 6, max drawdown -2934.3 pt, sum -1665.3 pt
+     slippage 0 pt/side: mean -2.13 pt, PF 0.94
+     slippage 1 pt/side: mean -4.13 pt, PF 0.88
+     slippage 2 pt/side: mean -6.13 pt, PF 0.83
+     no costs: mean -1.19 pt, PF 0.96
+  K2-B (no stop, aanvullend): mean net -6.75 pt = -3.48 bps (95% boot -10.79 to +3.68), win 55.3%, PF 0.84
+  median VA width 95.0 pt, median distance to target 87.2 pt, median stop distance 109.3 pt, median spread 1.00 pt
+
+=== aanvullend: VOL K1-A P0
+  counts: {'days': 679, 'open_out': 484, 'no_open_bar': 1, 'no_accept': 249, 'already': 50, 'setups': 185, 'no_prev_va': 0}
+  VOL K1-A P0: setups 185 (long 87, short 98)
+  C1 far side reached (no stop): 54/185 = 29.2%  (95% Wilson 23.1 to 36.1)
+     long: 26/87 = 29.9% (21.3 to 40.2)  insufficient
+     short: 28/98 = 28.6% (20.6 to 38.2)  insufficient
+  C3 K2-A: mean net -6.21 pt = -8.75 bps (95% boot -15.41 to -1.96), win 36.8%, PF 0.58, avg win +23.65 pt, avg loss -23.56 pt, mean R -0.282
+     exits: target 46, stop 61, 16:00 78; longest losing streak 7, max drawdown -1158.5 pt, sum -1148.5 pt
+     slippage 0 pt/side: mean -4.21 pt, PF 0.69
+     slippage 1 pt/side: mean -6.21 pt, PF 0.58
+     slippage 2 pt/side: mean -8.21 pt, PF 0.49
+     no costs: mean -3.21 pt, PF 0.75
+  K2-B (no stop, aanvullend): mean net -7.20 pt = -9.94 bps (95% boot -19.84 to -0.71), win 44.9%, PF 0.60
+  median VA width 32.0 pt, median distance to target 30.7 pt, median stop distance 34.7 pt, median spread 1.00 pt
+
+=== aanvullend: VOL K1-B P1
+  counts: {'days': 1704, 'open_out': 1194, 'no_open_bar': 6, 'no_accept': 807, 'already': 117, 'setups': 270, 'no_prev_va': 0}
+  Null A (K3-A): 270 twins per run, mean far-side share 43.8% (p5 39.3, p95 48.1), mean net -2.28 bps
+  Null B (same day, aanvullend): 270 setups with a candidate, mean far-side share 45.2% (p5 45.2, p95 45.2), mean net -1.34 bps
+  C2 percentile of the real far-side share vs Null A: 69.7; vs Null B: 50.0
+  (aanvullend) percentile of mean net bps K2-A vs Null A: 35.7; vs Null B: 3.8
+  VOL K1-B P1: setups 270 (long 136, short 134)
+  C1 far side reached (no stop): 122/270 = 45.2%  (95% Wilson 39.4 to 51.1)
+     long: 56/136 = 41.2% (33.3 to 49.6)
+     short: 66/134 = 49.3% (40.9 to 57.6)
+  C3 K2-A: mean net -5.89 pt = -3.45 bps (95% boot -11.01 to +3.83), win 55.9%, PF 0.84, avg win +57.05 pt, avg loss -85.76 pt, mean R -0.017
+     exits: target 121, stop 37, 16:00 112; longest losing streak 4, max drawdown -2649.4 pt, sum -1591.2 pt
+     slippage 0 pt/side: mean -3.89 pt, PF 0.89
+     slippage 1 pt/side: mean -5.89 pt, PF 0.84
+     slippage 2 pt/side: mean -7.89 pt, PF 0.80
+     no costs: mean -2.96 pt, PF 0.92
+  K2-B (no stop, aanvullend): mean net -8.93 pt = -5.21 bps (95% boot -13.70 to +2.94), win 57.8%, PF 0.79
+  median VA width 107.0 pt, median distance to target 69.2 pt, median stop distance 148.1 pt, median spread 1.00 pt
+
+=== aanvullend: VOL K1-B P0
+  counts: {'days': 679, 'open_out': 484, 'no_open_bar': 1, 'no_accept': 340, 'already': 45, 'setups': 99, 'no_prev_va': 0}
+  VOL K1-B P0: setups 99 (long 51, short 48)  INSUFFICIENT (<100)
+  C1 far side reached (no stop): 30/99 = 30.3%  (95% Wilson 22.1 to 40.0)
+     long: 14/51 = 27.5% (17.1 to 40.9)  insufficient
+     short: 16/48 = 33.3% (21.7 to 47.5)  insufficient
+  C3 K2-A: mean net -6.10 pt = -8.39 bps (95% boot -19.00 to +2.45), win 47.5%, PF 0.64, avg win +22.57 pt, avg loss -32.01 pt, mean R -0.213
+     exits: target 28, stop 24, 16:00 47; longest losing streak 6, max drawdown -609.8 pt, sum -603.9 pt
+     slippage 0 pt/side: mean -4.10 pt, PF 0.74
+     slippage 1 pt/side: mean -6.10 pt, PF 0.64
+     slippage 2 pt/side: mean -8.10 pt, PF 0.55
+     no costs: mean -3.10 pt, PF 0.80
+  K2-B (no stop, aanvullend): mean net -7.12 pt = -9.63 bps (95% boot -21.87 to +2.65), win 49.5%, PF 0.61
+  median VA width 41.0 pt, median distance to target 30.5 pt, median stop distance 47.8 pt, median spread 1.00 pt
