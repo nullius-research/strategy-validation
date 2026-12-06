@@ -1,0 +1,29 @@
+set  0: klassiek 1020, door filter  791 (78%), trades  630, R +0.066, Null B pct  52.0 (gem. 631 trades), Null A pct  92.8, lowP na opwarming 0.00-1.05
+set  1: klassiek 1046, door filter  786 (75%), trades  628, R -0.037, Null B pct  70.8 (gem. 629 trades), Null A pct  29.5, lowP na opwarming 0.00-1.00
+set  2: klassiek 1030, door filter  755 (73%), trades  602, R -0.048, Null B pct  12.9 (gem. 603 trades), Null A pct  17.9, lowP na opwarming 0.00-1.10
+set  3: klassiek 1068, door filter  844 (79%), trades  664, R -0.014, Null B pct  49.2 (gem. 665 trades), Null A pct  50.6, lowP na opwarming 0.00-1.15
+set  4: klassiek 1100, door filter  820 (75%), trades  645, R +0.011, Null B pct  31.8 (gem. 645 trades), Null A pct  68.8, lowP na opwarming 0.00-1.06
+set  5: klassiek 1028, door filter  847 (82%), trades  678, R -0.033, Null B pct  44.0 (gem. 678 trades), Null A pct  31.0, lowP na opwarming 0.00-1.11
+set  6: klassiek 1046, door filter  792 (76%), trades  600, R +0.044, Null B pct  20.1 (gem. 601 trades), Null A pct  88.5, lowP na opwarming 0.00-1.06
+set  7: klassiek 1054, door filter  808 (77%), trades  644, R -0.093, Null B pct   4.1 (gem. 645 trades), Null A pct   2.6, lowP na opwarming 0.00-1.22
+set  8: klassiek 1114, door filter  913 (82%), trades  725, R -0.057, Null B pct  63.1 (gem. 726 trades), Null A pct   4.9, lowP na opwarming 0.00-1.25
+set  9: klassiek 1087, door filter  837 (77%), trades  637, R -0.092, Null B pct  30.6 (gem. 638 trades), Null A pct   1.9, lowP na opwarming 0.00-1.05
+set 10: klassiek 1056, door filter  801 (76%), trades  635, R -0.081, Null B pct  12.3 (gem. 635 trades), Null A pct   3.5, lowP na opwarming 0.00-1.13
+set 11: klassiek 1102, door filter  885 (80%), trades  692, R -0.020, Null B pct  47.5 (gem. 693 trades), Null A pct  21.7, lowP na opwarming 0.00-1.18
+set 12: klassiek 1040, door filter  758 (73%), trades  590, R -0.061, Null B pct   1.4 (gem. 590 trades), Null A pct   8.6, lowP na opwarming 0.00-0.97
+set 13: klassiek 1149, door filter  869 (76%), trades  666, R +0.014, Null B pct  82.2 (gem. 667 trades), Null A pct  45.2, lowP na opwarming 0.00-1.10
+set 14: klassiek 1074, door filter  783 (73%), trades  616, R -0.032, Null B pct  15.1 (gem. 616 trades), Null A pct  22.9, lowP na opwarming 0.00-1.05
+set 15: klassiek 1048, door filter  761 (73%), trades  611, R +0.043, Null B pct  79.9 (gem. 611 trades), Null A pct  69.8, lowP na opwarming 0.00-0.99
+set 16: klassiek 1083, door filter  840 (78%), trades  648, R +0.033, Null B pct  36.5 (gem. 649 trades), Null A pct  73.6, lowP na opwarming 0.00-1.10
+set 17: klassiek  987, door filter  792 (80%), trades  622, R -0.004, Null B pct  88.3 (gem. 623 trades), Null A pct  59.3, lowP na opwarming 0.00-1.04
+set 18: klassiek 1097, door filter  853 (78%), trades  662, R -0.018, Null B pct  89.5 (gem. 663 trades), Null A pct  35.9, lowP na opwarming 0.00-1.02
+set 19: klassiek 1076, door filter  837 (78%), trades  675, R -0.022, Null B pct   9.8 (gem. 676 trades), Null A pct  20.6, lowP na opwarming 0.00-1.22
+set 20: klassiek 1010, door filter  797 (79%), trades  611, R +0.065, Null B pct  84.1 (gem. 612 trades), Null A pct  95.5, lowP na opwarming 0.00-1.06
+set 21: klassiek 1034, door filter  806 (78%), trades  640, R -0.003, Null B pct  55.6 (gem. 640 trades), Null A pct  47.6, lowP na opwarming 0.00-1.16
+set 22: klassiek 1082, door filter  825 (76%), trades  653, R -0.038, Null B pct  86.4 (gem. 653 trades), Null A pct  28.4, lowP na opwarming 0.00-1.15
+set 23: klassiek 1071, door filter  773 (72%), trades  594, R +0.079, Null B pct  17.1 (gem. 594 trades), Null A pct  83.2, lowP na opwarming 0.00-1.02
+
+Null B: gemiddeld percentiel 45.2, boven 95: 0 van 24
+Null A: gemiddeld percentiel 41.9, boven 95: 1 van 24
+Aandeel signalen door het filter op ruis: gemiddeld 77% (min 72, max 82)
+RUISCONTROLE Null B GESLAAGD | Null A GESLAAGD

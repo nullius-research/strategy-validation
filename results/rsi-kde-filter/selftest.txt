@@ -1,0 +1,15 @@
+[OK ] RSI(2) handreeks [ nan  nan 100.  50.  25.  75.]
+[OK ] RSI(14) tweede implementatie max verschil 0.00e+00
+[OK ] ATR(14) tweede implementatie max verschil 0.00e+00
+[OK ] KDE dichtheid totale dichtheid 1.0530
+[OK ] Afkappen: RSI, ATR, KDE en signalen gelijk tot het afkappunt 
+      KDE-waarde bereik: low 0.000 tot 3.966, high 0.001 tot 79.788
+      klassieke signalen na opwarming 279, door filter 223, eerste klare bar 19608
+[OK ] Pivot hoog op bar 50 pas geteld op bar 71 (aantal op 70: 0, op 71: 1)
+[OK ] Meelopende stop + gat: uit op de open (k=4, uit 99.0)
+[OK ] Stop geraakt binnen de bar: uit op de (al meegelopen) stop 98.5 (k=2, uit 98.5)
+[OK ] K3-B activering na 2x ATR winst (k=4, uit 99.0)
+[OK ] K3-B zonder activering: vaste stop (k=4, uit 98.0)
+[OK ] Short spiegel van de long (k=4, uit 101.0)
+
+ZELFTEST GESLAAGD
