@@ -1,0 +1,8 @@
+trades P1: 462
+retest op de bar direct na de uitbraak: 226 (48.9%)
+bars tussen uitbraak en retest: mediaan 2
+verste koers voorbij de lijn vóór de retest: mediaan 1.93 pt; mediaan 0.23 x de range
+  minstens 0.25 x de range voorbij de lijn: 221 trades (47.8%)
+  minstens 0.5 x de range voorbij de lijn: 109 trades (23.6%)
+  minstens 1.0 x de range voorbij de lijn: 40 trades (8.7%)
+mediane range 9:30: 7.80 pt

@@ -1,0 +1,21 @@
+OK   long: left the line, then retest (no colour rule)
+OK   stop under retest wick
+OK   target = day extreme when >= 2R
+OK   target hit at col 9
+OK   touch before leaving is no retest; close inside ends day
+OK   other side ignored after first breakout
+OK   short: retest col 7, stop above wick
+OK   target = 2R when day low closer
+OK   breakout bar fully beyond counts as left
+OK   retest bar closing inside ends day
+OK   retest at 10:30 (col 60) ignored
+OK   retest at 10:29 (col 59) taken, entry 10:30
+OK   entry through stop -> gap
+OK   K1 C: 1.6 above line < 2 (1x range) -> no retest
+OK   K1 B: 1.6 >= 1 (0.5x range) -> trade
+OK   net R with cost
+OK   null A: own direction column equals the trade
+OK   null A centred on table mean
+OK   null B finite
+OK   funnel adds up
+SELFTEST PASSED

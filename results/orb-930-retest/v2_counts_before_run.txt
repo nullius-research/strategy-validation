@@ -1,0 +1,12 @@
+US500 los=bar kleureis=ja: 2017-2019 89, 2020-13dec2024 183, 16dec2024-nov2026 60, totaal 332
+US500 los=bar kleureis=nee: 2017-2019 151, 2020-13dec2024 330, 16dec2024-nov2026 117, totaal 598
+US500 los=0.5 kleureis=ja: 2017-2019 64, 2020-13dec2024 130, 16dec2024-nov2026 44, totaal 238
+US500 los=0.5 kleureis=nee: 2017-2019 121, 2020-13dec2024 226, 16dec2024-nov2026 82, totaal 429
+US500 los=1.0 kleureis=ja: 2017-2019 31, 2020-13dec2024 49, 16dec2024-nov2026 20, totaal 100
+US500 los=1.0 kleureis=nee: 2017-2019 53, 2020-13dec2024 84, 16dec2024-nov2026 34, totaal 171
+USTEC los=bar kleureis=ja: 2017-2019 65, 2020-13dec2024 147, 16dec2024-nov2026 59, totaal 271
+USTEC los=bar kleureis=nee: 2017-2019 136, 2020-13dec2024 297, 16dec2024-nov2026 107, totaal 540
+USTEC los=0.5 kleureis=ja: 2017-2019 48, 2020-13dec2024 96, 16dec2024-nov2026 33, totaal 177
+USTEC los=0.5 kleureis=nee: 2017-2019 106, 2020-13dec2024 191, 16dec2024-nov2026 65, totaal 362
+USTEC los=1.0 kleureis=ja: 2017-2019 15, 2020-13dec2024 24, 16dec2024-nov2026 9, totaal 48
+USTEC los=1.0 kleureis=nee: 2017-2019 34, 2020-13dec2024 59, 16dec2024-nov2026 20, totaal 113

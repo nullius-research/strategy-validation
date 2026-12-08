@@ -1,0 +1,28 @@
+set  0: trades  582 win  29.7% netR -1.273 grossR -0.016 | NullA mean -1.189 pct   4.8 | NullB mean -1.259 pct  40.5
+set  1: trades  577 win  34.7% netR -1.078 grossR +0.139 | NullA mean -1.201 pct  99.0 | NullB mean -1.221 pct  99.4
+set  2: trades  582 win  29.0% netR -1.230 grossR -0.052 | NullA mean -1.225 pct  45.7 | NullB mean -1.179 pct  19.7
+set  3: trades  588 win  29.8% netR -1.277 grossR -0.036 | NullA mean -1.329 pct  86.2 | NullB mean -1.256 pct  36.6
+set  4: trades  588 win  26.5% netR -1.396 grossR -0.128 | NullA mean -1.291 pct   1.8 | NullB mean -1.280 pct   2.4
+set  5: trades  573 win  27.6% netR -1.304 grossR -0.084 | NullA mean -1.224 pct   6.0 | NullB mean -1.223 pct   8.5
+set  6: trades  607 win  26.7% netR -1.386 grossR -0.130 | NullA mean -1.300 pct   3.7 | NullB mean -1.266 pct   2.1
+set  7: trades  580 win  29.7% netR -1.247 grossR -0.028 | NullA mean -1.245 pct  49.0 | NullB mean -1.226 pct  35.7
+set  8: trades  605 win  27.8% netR -1.329 grossR -0.088 | NullA mean -1.265 pct   9.4 | NullB mean -1.253 pct   9.5
+set  9: trades  612 win  31.9% netR -1.166 grossR +0.059 | NullA mean -1.192 pct  71.8 | NullB mean -1.232 pct  87.5
+set 10: trades  585 win  31.6% netR -1.205 grossR -0.007 | NullA mean -1.208 pct  52.6 | NullB mean -1.206 pct  50.1
+set 11: trades  591 win  29.6% netR -1.278 grossR -0.046 | NullA mean -1.257 pct  34.8 | NullB mean -1.237 pct  24.2
+set 12: trades  608 win  31.7% netR -1.184 grossR +0.056 | NullA mean -1.175 pct  43.5 | NullB mean -1.254 pct  89.0
+set 13: trades  543 win  30.4% netR -1.237 grossR +0.000 | NullA mean -1.221 pct  37.8 | NullB mean -1.251 pct  60.1
+set 14: trades  602 win  31.6% netR -1.208 grossR +0.037 | NullA mean -1.266 pct  88.4 | NullB mean -1.260 pct  81.0
+set 15: trades  593 win  32.0% netR -1.206 grossR +0.027 | NullA mean -1.206 pct  50.2 | NullB mean -1.236 pct  69.5
+set 16: trades  576 win  31.2% netR -1.190 grossR +0.029 | NullA mean -1.233 pct  78.8 | NullB mean -1.235 pct  78.5
+set 17: trades  579 win  29.7% netR -1.269 grossR -0.021 | NullA mean -1.300 pct  74.4 | NullB mean -1.261 pct  43.5
+set 18: trades  612 win  29.9% netR -1.252 grossR -0.049 | NullA mean -1.227 pct  30.1 | NullB mean -1.215 pct  26.8
+set 19: trades  555 win  32.4% netR -1.149 grossR +0.043 | NullA mean -1.234 pct  94.5 | NullB mean -1.197 pct  79.3
+set 20: trades  613 win  30.0% netR -1.225 grossR -0.036 | NullA mean -1.200 pct  30.9 | NullB mean -1.201 pct  33.5
+set 21: trades  585 win  28.4% netR -1.320 grossR -0.062 | NullA mean -1.347 pct  71.0 | NullB mean -1.268 pct  18.4
+set 22: trades  596 win  32.4% netR -1.149 grossR +0.062 | NullA mean -1.175 pct  67.8 | NullB mean -1.218 pct  87.5
+set 23: trades  581 win  28.4% netR -1.310 grossR -0.071 | NullA mean -1.263 pct  17.0 | NullB mean -1.245 pct  14.1
+Null A: mean percentile 47.9, above 95: 1 of 24 -> PASS
+Null B: mean percentile 45.7, above 95: 1 of 24 -> PASS
+mean trades per set 588; mean gross R on noise -0.017; net R -1.244
+NOISE CHECK PASSED

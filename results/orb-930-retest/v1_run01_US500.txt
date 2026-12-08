@@ -1,0 +1,80 @@
+Test R2 run 01, market US500, file US500_M1_201208060000_202611272014.csv, hypothesis v1.1, slippage 0.25 pt per side
+valid days 2333 (weekdays with RTH bars 2799)
+
+== P1 2020-01-02 to 2024-12-13
+  funnel: valid days 1236, no range 6, no breakout 5, breakout without signal 763, gap through stop 0, trades 462
+P1: trades 462 (long 233, short 229)
+  winrate 29.22% (95% 25.26-33.53) vs claim 59.19%
+  mean net R -0.550 (95% -0.675 to -0.423); gross R -0.106
+  profit factor net 0.455 (95% 0.370-0.558) vs claim 4.15; gross 0.848
+  exits: stop 69.9%  target 29.4%  time 0.6%
+  median stop distance 2.21 pt; median cost 0.348 R; longest losing streak 17
+  slippage x0: mean net R -0.257, winrate 30.09%, PF 0.679
+  slippage x2: mean net R -0.842, winrate 28.14%, PF 0.314
+  no costs: mean R -0.106, winrate 30.09%, PF 0.848
+  Null A: mean -0.429 (2.5-97.5: -0.541 to -0.318), percentile real 1.7
+  Null B: mean -0.459 (2.5-97.5: -0.584 to -0.331), percentile real 7.8
+  long: 233 trades, win 28.3%, mean net R -0.585, PF 0.430
+  short: 229 trades, win 30.1%, mean net R -0.514, PF 0.481
+
+== P0 2024-12-16 to 2025-12-15
+  funnel: valid days 247, no range 0, no breakout 1, breakout without signal 149, gap through stop 0, trades 97
+P0: trades 97 (long 51, short 46)  ONVOLDOENDE (<100)
+  winrate 28.87% (95% 20.79-38.55) vs claim 59.19%
+  mean net R -0.507 (95% -0.787 to -0.220); gross R -0.134
+  profit factor net 0.492 (95% 0.300-0.753) vs claim 4.15; gross 0.812
+  exits: stop 71.1%  target 28.9%  time 0.0%
+  median stop distance 2.81 pt; median cost 0.285 R; longest losing streak 11
+  slippage x0: mean net R -0.279, winrate 28.87%, PF 0.661
+  slippage x2: mean net R -0.735, winrate 28.87%, PF 0.374
+  no costs: mean R -0.134, winrate 28.87%, PF 0.812
+  Null A: mean -0.398 (2.5-97.5: -0.631 to -0.167), percentile real 20.6
+  Null B: mean -0.371 (2.5-97.5: -0.644 to -0.095), percentile real 16.8
+  long: 51 trades (onvoldoende), win 25.5%, mean net R -0.628, PF 0.404
+  short: 46 trades (onvoldoende), win 32.6%, mean net R -0.373, PF 0.602
+
+== P2 2025-12-16 to 2026-11-25
+  funnel: valid days 236, no range 1, no breakout 0, breakout without signal 131, gap through stop 0, trades 104
+P2: trades 104 (long 53, short 51)
+  winrate 33.65% (95% 25.30-43.17) vs claim 59.19%
+  mean net R -0.291 (95% -0.559 to -0.018); gross R +0.010
+  profit factor net 0.659 (95% 0.424-0.985) vs claim 4.15; gross 1.014
+  exits: stop 66.3%  target 33.7%  time 0.0%
+  median stop distance 3.11 pt; median cost 0.258 R; longest losing streak 9
+  slippage x0: mean net R -0.103, winrate 33.65%, PF 0.859
+  slippage x2: mean net R -0.478, winrate 33.65%, PF 0.507
+  no costs: mean R +0.010, winrate 33.65%, PF 1.014
+  Null A: mean -0.275 (2.5-97.5: -0.521 to -0.031), percentile real 47.1
+  Null B: mean -0.294 (2.5-97.5: -0.554 to -0.031), percentile real 51.3
+  long: 53 trades (onvoldoende), win 32.1%, mean net R -0.340, PF 0.608
+  short: 51 trades (onvoldoende), win 35.3%, mean net R -0.240, PF 0.713
+
+== P3 2017-01-01 to 2019-12-31
+  funnel: valid days 614, no range 1, no breakout 1, breakout without signal 381, gap through stop 0, trades 231
+P3: trades 231 (long 127, short 104)
+  winrate 26.84% (95% 21.54-32.90) vs claim 59.19%
+  mean net R -2.255 (95% -3.560 to -1.247); gross R -0.259
+  profit factor net 0.121 (95% 0.073-0.211) vs claim 4.15; gross 0.692
+  exits: stop 71.0%  target 29.0%  time 0.0%
+  median stop distance 1.01 pt; median cost 0.891 R; longest losing streak 18
+  slippage x0: mean net R -0.784, winrate 29.00%, PF 0.372
+  slippage x2: mean net R -3.727, winrate 23.81%, PF 0.049
+  no costs: mean R -0.259, winrate 29.00%, PF 0.692
+  Null A: mean -2.002 (2.5-97.5: -2.202 to -1.804), percentile real 0.6
+  Null B: mean -1.987 (2.5-97.5: -2.174 to -1.804), percentile real 0.4
+  long: 127 trades, win 26.0%, mean net R -2.435, PF 0.109
+  short: 104 trades, win 27.9%, mean net R -2.036, PF 0.138
+
+== per year (P1 and later)
+  2020: 84 trades, win 27.4%, mean net R -0.691, PF 0.375
+  2021: 90 trades, win 26.7%, mean net R -0.738, PF 0.340
+  2022: 92 trades, win 32.6%, mean net R -0.300, PF 0.658
+  2023: 95 trades, win 36.8%, mean net R -0.299, PF 0.659
+  2024: 106 trades, win 24.5%, mean net R -0.680, PF 0.359
+  2025: 95 trades, win 27.4%, mean net R -0.544, PF 0.460
+  2026: 101 trades, win 33.7%, mean net R -0.290, PF 0.659
+
+== verdict P1 (section 10)
+  C1 winrate: upper 33.53% vs 59.19% -> GEFALSIFIEERD
+  C2 PF: upper 0.558 vs 4.15 -> GEFALSIFIEERD
+  C3: pct Null A 1.7, pct Null B 7.8 -> GEFALSIFIEERD

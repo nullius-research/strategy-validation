@@ -121,6 +121,7 @@ Trade logs and summaries per test, so every number we publish can be checked.
 | Parabolic SAR (0.02, 0.2) with a trailing stop on the dots and a 3R target, gold 4 hours, 2024-2026 decisive, 256 trades, plus a two-phase prop firm challenge (1,000 start days); 2017-2024 supplementary | [`results/gold-psar`](results/gold-psar/) |
 | Market Profile "80% rule" (open outside yesterday's value area, two 30-minute periods back inside, does price reach the other side?), Nasdaq 100 M1, 2020-2026 decisive, 451 setups; tick-volume value area, stricter variant and 2017-2019 supplementary | [`results/value-area-80`](results/value-area-80/) |
 | RSI(14) crossing back over 30/70, filtered by a kernel density estimate of the RSI at past pivots ("KDE above 50%"), stop and trail 2x ATR, BTC, gold, S&P 500 and EUR/GBP 30 minutes, whole available history decisive, 2,212 trades, against the same number of random RSI signals | [`results/rsi-kde-filter`](results/rsi-kde-filter/) |
+| 9:30 candle opening range with a retest (first 1-minute close outside the first 5 minutes sets the direction, price leaves the line, entry on the retest, stop beyond the wick, day extreme or 2R, exit 11:00), S&P 500 M1, 2017-2026 decisive, 600 trades, against coin-flip direction and random minute; a first, looser reading (2020-2024, 462 trades) and the Nasdaq 100 supplementary | [`results/orb-930-retest`](results/orb-930-retest/) |
 
 ## Licence
 

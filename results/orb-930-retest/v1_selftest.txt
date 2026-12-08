@@ -1,0 +1,19 @@
+OK   long signal found
+OK   long entry/stop/target
+OK   long target hit at col 9 (2R = 102.32 > 102.4?)
+OK   cancel after close back inside
+OK   breakout bar not a signal
+OK   short signal
+OK   stop wins when stop and target in one bar
+OK   target in entry bar ignored, time exit 10:59
+OK   gap through stop exits at open
+OK   entry at/through stop -> gap, no trade
+OK   signal at 10:30 (col 60) ignored
+OK   signal at 10:29 (col 59) taken, entry 10:30
+OK   net R with cost
+OK   other side trades after one side cancelled
+OK   null A table: real trade equals its own direction column
+OK   null A runs centred on mean of table
+OK   null B finite
+OK   funnel adds up
+SELFTEST PASSED

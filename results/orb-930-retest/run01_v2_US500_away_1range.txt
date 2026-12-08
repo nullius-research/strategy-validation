@@ -1,0 +1,104 @@
+Test R2 v2 run 01, market US500, file US500_M1_201208060000_202611272014.csv, hypothesis v2.0, away=1.0, slippage 0.25 pt per side
+valid days 2333 (weekdays with RTH bars 2799)
+
+== PV2 2017-01-01 to 2026-11-25
+  funnel: valid days 2333, no range 8, no breakout 7, did not leave the line 1677, left but no retest 470, gap through stop 0, trades 171
+PV2: trades 171 (long 71, short 100)
+  winrate 18.71% (95% 13.58-25.22) vs claim 59.19%
+  mean net R -1.506 (95% -5.369 to +3.579); gross R +2.560
+  profit factor net 0.644 (95% 0.104-2.317) vs claim 4.15; gross 4.150
+  target = day extreme (>= 2R): 88.9% of trades; median target 7.40 R
+  exits: stop 81.3%  target 18.7%  time 0.0%
+  median stop distance 1.11 pt; median cost 0.693 R; longest losing streak 23
+  slippage x0: mean net R +0.826, winrate 18.71%, PF 1.365
+  slippage x2: mean net R -3.837, winrate 18.13%, PF 0.381
+  no costs: mean R +2.560, winrate 18.71%, PF 4.150
+  Null A: mean -2.861 (2.5-97.5: -4.376 to -1.348), percentile real 86.9
+  Null B: mean -3.364 (2.5-97.5: -4.411 to +1.226), percentile real 91.6
+  long: 71 trades (onvoldoende), win 19.7%, mean net R +0.063, PF 1.011
+  short: 100 trades, win 18.0%, mean net R -2.619, PF 0.219
+
+== P1 2020-01-02 to 2024-12-13
+  funnel: valid days 1236, no range 6, no breakout 5, did not leave the line 903, left but no retest 238, gap through stop 0, trades 84
+P1: trades 84 (long 32, short 52)  ONVOLDOENDE (<100)
+  winrate 25.00% (95% 16.97-35.21) vs claim 59.19%
+  mean net R -1.395 (95% -3.674 to +0.011); gross R +0.237
+  profit factor net 0.388 (95% 0.157-0.994) vs claim 4.15; gross 1.317
+  target = day extreme (>= 2R): 89.3% of trades; median target 7.34 R
+  exits: stop 75.0%  target 25.0%  time 0.0%
+  median stop distance 1.51 pt; median cost 0.511 R; longest losing streak 13
+  slippage x0: mean net R -0.354, winrate 25.00%, PF 0.728
+  slippage x2: mean net R -2.436, winrate 25.00%, PF 0.252
+  no costs: mean R +0.237, winrate 25.00%, PF 1.317
+  Null A: mean -1.718 (2.5-97.5: -2.078 to -1.350), percentile real 95.8
+  Null B: mean -0.947 (2.5-97.5: -2.102 to +9.193), percentile real 57.5
+  long: 32 trades (onvoldoende), win 31.2%, mean net R -0.198, PF 0.825
+  short: 52 trades (onvoldoende), win 21.2%, mean net R -2.132, PF 0.286
+
+== P0 2024-12-16 to 2025-12-15
+  funnel: valid days 247, no range 0, no breakout 1, did not leave the line 165, left but no retest 59, gap through stop 0, trades 22
+P0: trades 22 (long 9, short 13)  ONVOLDOENDE (<100)
+  winrate 18.18% (95% 7.31-38.52) vs claim 59.19%
+  mean net R -0.102 (95% -1.354 to +1.676); gross R +0.422
+  profit factor net 0.917 (95% 0.060-2.581) vs claim 4.15; gross 1.516
+  target = day extreme (>= 2R): 81.8% of trades; median target 6.72 R
+  exits: stop 81.8%  target 18.2%  time 0.0%
+  median stop distance 2.36 pt; median cost 0.347 R; longest losing streak 16
+  slippage x0: mean net R +0.216, winrate 18.18%, PF 1.221
+  slippage x2: mean net R -0.420, winrate 18.18%, PF 0.714
+  no costs: mean R +0.422, winrate 18.18%, PF 1.516
+  Null A: mean -0.584 (2.5-97.5: -1.388 to +0.215), percentile real 82.6
+  Null B: mean -0.422 (2.5-97.5: -1.388 to +1.288), percentile real 73.0
+  long: 9 trades (onvoldoende), win 22.2%, mean net R +1.215, PF 2.132
+  short: 13 trades (onvoldoende), win 15.4%, mean net R -1.014, PF 0.238
+
+== P2 2025-12-16 to 2026-11-25
+  funnel: valid days 236, no range 1, no breakout 0, did not leave the line 178, left but no retest 45, gap through stop 0, trades 12
+P2: trades 12 (long 5, short 7)  ONVOLDOENDE (<100)
+  winrate 0.00% (95% 0.00-24.25) vs claim 59.19%
+  mean net R -1.640 (95% -1.891 to -1.404); gross R -1.000
+  profit factor net 0.000 (95% 0.000-0.000) vs claim 4.15; gross 0.000
+  target = day extreme (>= 2R): 91.7% of trades; median target 9.15 R
+  exits: stop 100.0%  target 0.0%  time 0.0%
+  median stop distance 1.46 pt; median cost 0.554 R; longest losing streak 12
+  slippage x0: mean net R -1.240, winrate 0.00%, PF 0.000
+  slippage x2: mean net R -2.040, winrate 0.00%, PF 0.000
+  no costs: mean R -1.000, winrate 0.00%, PF 0.000
+  Null A: mean -1.271 (2.5-97.5: -1.640 to -0.884), percentile real 25.6
+  Null B: mean -0.696 (2.5-97.5: -1.640 to +1.576), percentile real 8.2
+  long: 5 trades (onvoldoende), win 0.0%, mean net R -1.463, PF 0.000
+  short: 7 trades (onvoldoende), win 0.0%, mean net R -1.766, PF 0.000
+
+== P3 2017-01-01 to 2019-12-31
+  funnel: valid days 614, no range 1, no breakout 1, did not leave the line 431, left but no retest 128, gap through stop 0, trades 53
+P3: trades 53 (long 25, short 28)  ONVOLDOENDE (<100)
+  winrate 13.21% (95% 6.55-24.84) vs claim 59.19%
+  mean net R -2.233 (95% -13.931 to +14.164); gross R +7.935
+  profit factor net 0.756 (95% 0.012-3.411) vs claim 4.15; gross 10.143
+  target = day extreme (>= 2R): 90.6% of trades; median target 7.65 R
+  exits: stop 86.8%  target 13.2%  time 0.0%
+  median stop distance 0.51 pt; median cost 1.765 R; longest losing streak 10
+  slippage x0: mean net R +3.416, winrate 13.21%, PF 1.752
+  slippage x2: mean net R -7.882, winrate 11.32%, PF 0.427
+  no costs: mean R +7.935, winrate 13.21%, PF 10.143
+  Null A: mean -6.068 (2.5-97.5: -10.640 to -1.369), percentile real 60.9
+  Null B: mean -8.918 (2.5-97.5: -10.943 to -1.181), percentile real 93.3
+  long: 25 trades (onvoldoende), win 8.0%, mean net R +0.286, PF 1.021
+  short: 28 trades (onvoldoende), win 17.9%, mean net R -4.482, PF 0.165
+
+== per year
+  2017: 9 trades, win 11.1%, mean net R -30.774, PF 0.043
+  2018: 25 trades, win 20.0%, mean net R +8.464, PF 2.511
+  2019: 19 trades, win 5.3%, mean net R -2.789, PF 0.039
+  2020: 18 trades, win 22.2%, mean net R -0.393, PF 0.724
+  2021: 13 trades, win 15.4%, mean net R -1.282, PF 0.195
+  2022: 14 trades, win 42.9%, mean net R +0.665, PF 1.752
+  2023: 24 trades, win 29.2%, mean net R -0.346, PF 0.755
+  2024: 17 trades, win 11.8%, mean net R -5.731, PF 0.044
+  2025: 21 trades, win 19.0%, mean net R -0.043, PF 0.965
+  2026: 11 trades, win 0.0%, mean net R -1.642, PF 0.000
+
+== verdict PV2 (hypothesis v2.0, section 6)
+  C1 winrate: upper 25.22% vs 59.19% -> GEFALSIFIEERD
+  C2 PF: upper 2.317 vs 4.15 -> GEFALSIFIEERD
+  C3: pct Null A 86.9, pct Null B 91.6 -> GEFALSIFIEERD
