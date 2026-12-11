@@ -70,7 +70,7 @@ At the claim's cost level (0.25 point plus 0.125 commission per side, no spread,
 
 ## TradingView version (backtest only)
 
-`nasdaq-5min-breakout/tradingview_backtest.pine` is the same rule as a TradingView strategy, for checking this measurement on your own data. It places no orders on realtime bars and has no alerts: it is a research tool, not a trading system. It will not match these trades one for one: it uses your chart's 5-minute bars and TradingView's intrabar assumptions instead of a minute-by-minute bid path with the real spread. The table on the chart shows net R after the cost inputs.
+`nasdaq-5min-breakout/tradingview_backtest.pine` is the same rule as a TradingView strategy, for checking this measurement on your own data. It places no orders on realtime bars and has no alerts: it is a research tool, not a trading system. It will not match these trades one for one: it uses your chart's 5-minute bars and TradingView's intrabar assumptions instead of a minute-by-minute bid path with the real spread. Slippage is 4 ticks per side by default (1 point on Nasdaq 100 futures); the table on the chart shows net R after slippage and a spread input.
 
 ## Read this before you draw a conclusion
 

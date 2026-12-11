@@ -25,15 +25,16 @@
 // Known differences with the measurement (so results will not match trade for trade):
 //   - The measurement walks every trade minute by minute on bid prices with the real spread; this script uses the
 //     5-minute bars of your chart and TradingView's intrabar assumptions (turn on Bar Magnifier if you have it).
-//   - Costs: the Strategy Tester shows results before costs unless you set them in Properties. The R table on the
-//     chart subtracts the costs from the inputs below (the measurement: spread from the data plus 1 point per side).
+//   - Costs: slippage is 4 ticks per side by default (1 point on Nasdaq 100 futures, tick 0.25; adjust it in
+//     Properties for other symbols). The fills, the Strategy Tester and the R table include it. The R table also
+//     subtracts the spread input once per trade (the measurement: spread from the data plus 1 point per side).
 //   - The measurement skips days with less than 90% of the exchange minutes; this script only checks that a session
 //     is nearly complete before it enters the noise band history.
 
 //@version=6
 strategy("Nasdaq 5-min breakout, noise band [Null Test 32, backtest only]", shorttitle = "NT32 backtest only", overlay = true,
      initial_capital = 100000, default_qty_type = strategy.fixed, default_qty_value = 1, pyramiding = 0,
-     commission_type = strategy.commission.cash_per_contract, commission_value = 0, slippage = 0,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0, slippage = 4,
      process_orders_on_close = false, calc_on_every_tick = false, max_bars_back = 2000)
 
 if timeframe.period != "5"
@@ -42,8 +43,7 @@ if timeframe.period != "5"
 // ---------------------------------------------------------------- inputs
 fromDate  = input.time(timestamp("2017-01-01T00:00:00"), "Test from")
 toDate    = input.time(timestamp("2026-11-27T23:59:00"), "Test to")
-slipPts   = input.float(1.0, "Slippage per side (points), for the R table", minval = 0)
-spreadPts = input.float(1.0, "Spread per trade (points), for the R table", minval = 0)
+spreadPts = input.float(1.0, "Spread per trade in points (R table only; slippage is in Properties)", minval = 0)
 showLines = input.bool(true, "Show EMA16, 8-bar channel and noise band")
 
 // ---------------------------------------------------------------- fixed numbers from the source
@@ -194,7 +194,7 @@ if barstate.islastconfirmedhistory or (barstate.islast and not barstate.isrealti
         if i >= cnt
             break
         dir = strategy.closedtrades.size(i) > 0 ? 1.0 : -1.0
-        pts = (strategy.closedtrades.exit_price(i) - strategy.closedtrades.entry_price(i)) * dir - 2 * slipPts - spreadPts
+        pts = (strategy.closedtrades.exit_price(i) - strategy.closedtrades.entry_price(i)) * dir - spreadPts
         r = pts / riskArr.get(i)
         n += 1
         sumR += r
@@ -205,7 +205,7 @@ if barstate.islastconfirmedhistory or (barstate.islast and not barstate.isrealti
             gl -= r
     t = table.new(position.top_right, 2, 7, bgcolor = color.new(#14171C, 5), border_color = #2A2F36, border_width = 1)
     t.cell(0, 0, "BACKTEST ONLY", text_color = #FF2B2B, text_size = size.small)
-    t.cell(1, 0, "net R after cost inputs", text_color = color.silver, text_size = size.small)
+    t.cell(1, 0, "net R after slippage and spread", text_color = color.silver, text_size = size.small)
     t.cell(0, 1, "Trades", text_color = color.silver, text_size = size.small)
     t.cell(1, 1, str.tostring(n), text_color = color.white, text_size = size.small)
     t.cell(0, 2, "Win rate", text_color = color.silver, text_size = size.small)
