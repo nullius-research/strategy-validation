@@ -1,0 +1,25 @@
+set  0: trades 833, mean -0.1055 R, pct Null A 60.1, Null B 72.1
+set  1: trades 871, mean -0.1573 R, pct Null A 25.1, Null B 28.0
+set  2: trades 838, mean -0.1343 R, pct Null A 38.5, Null B 39.2
+set  3: trades 814, mean -0.0974 R, pct Null A 73.7, Null B 72.9
+set  4: trades 787, mean -0.1561 R, pct Null A 25.9, Null B 20.3
+set  5: trades 827, mean -0.0557 R, pct Null A 66.3, Null B 89.9
+set  6: trades 788, mean -0.1356 R, pct Null A 50.1, Null B 55.1
+set  7: trades 851, mean -0.1428 R, pct Null A 36.8, Null B 39.8
+set  8: trades 806, mean -0.0790 R, pct Null A 67.7, Null B 84.3
+set  9: trades 771, mean -0.0966 R, pct Null A 62.0, Null B 79.5
+set 10: trades 815, mean -0.0938 R, pct Null A 50.9, Null B 79.2
+set 11: trades 843, mean -0.1394 R, pct Null A 32.7, Null B 48.6
+set 12: trades 771, mean -0.0203 R, pct Null A 92.0, Null B 96.2
+set 13: trades 846, mean -0.0832 R, pct Null A 82.0, Null B 79.4
+set 14: trades 844, mean -0.1066 R, pct Null A 62.4, Null B 54.1
+set 15: trades 821, mean -0.1573 R, pct Null A 54.8, Null B 39.4
+set 16: trades 821, mean -0.0980 R, pct Null A 73.1, Null B 71.3
+set 17: trades 819, mean -0.1488 R, pct Null A 42.4, Null B 46.4
+set 18: trades 822, mean -0.1622 R, pct Null A 16.2, Null B 19.7
+set 19: trades 801, mean -0.1081 R, pct Null A 43.5, Null B 65.2
+set 20: trades 812, mean +0.0116 R, pct Null A 95.2, Null B 99.2
+set 21: trades 867, mean -0.1474 R, pct Null A 54.1, Null B 20.8
+set 22: trades 862, mean -0.1678 R, pct Null A 11.2, Null B 17.3
+set 23: trades 832, mean -0.1564 R, pct Null A 45.6, Null B 31.1
+mean percentile Null A 52.6 (above 95: 1), Null B 56.2 (above 95: 2); median trades 822 -> PASS

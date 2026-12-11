@@ -1,0 +1,220 @@
+// This source code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/
+// © Nullius Research
+//
+// Nasdaq 5-minute breakout with a noise band. Backtest only.
+// The rule as measured in Null Test 32 (test Y). Code, hypothesis, controls and all trades of the measurement:
+// https://github.com/nullius-research/strategy-validation/tree/main/results/nasdaq-5min-breakout
+//
+// BACKTEST ONLY. This script places no orders on realtime bars and has no alerts. It is a research tool to check a
+// published measurement, not a trading system. A measurement, not a recommendation. Not financial advice.
+// Test it yourself and make your own judgment and decision.
+//
+// Rule (hypothesis v1.0, choices K1 A, K2 A, K3 A, K4 A), on a 5-minute chart, New York time:
+//   Long when all five hold at a 5-minute close (short mirrored):
+//   1. close > EMA16 and EMA16 > EMA16 three bars earlier
+//   2. close > highest high of the 8 bars before the signal bar
+//   3. efficiency ratio over 20 bars > 0.40
+//   4. close > upper noise band: max(today's 9:30 open, previous session's 16:00 close) x (1 + m),
+//      m = mean over the previous 14 sessions of |close at the same clock time / 9:30 open - 1|
+//   5. entry (open of the next bar) between 9:40 and 14:55
+//   Initial stop 2 x ATR14 (simple average of the true range) of the signal bar; trailing stop 3.5 x ATR14 behind
+//   the extreme since entry, updated at each 5-minute close, only tighter; flat at the 15:55 open.
+//   After an exit, a new entry needs a 5-minute close inside the 8-bar channel, or a new day.
+//   1 R = 2 x ATR14 of the signal bar.
+//
+// Known differences with the measurement (so results will not match trade for trade):
+//   - The measurement walks every trade minute by minute on bid prices with the real spread; this script uses the
+//     5-minute bars of your chart and TradingView's intrabar assumptions (turn on Bar Magnifier if you have it).
+//   - Costs: the Strategy Tester shows results before costs unless you set them in Properties. The R table on the
+//     chart subtracts the costs from the inputs below (the measurement: spread from the data plus 1 point per side).
+//   - The measurement skips days with less than 90% of the exchange minutes; this script only checks that a session
+//     is nearly complete before it enters the noise band history.
+
+//@version=6
+strategy("Nasdaq 5-min breakout, noise band [Null Test 32, backtest only]", shorttitle = "NT32 backtest only", overlay = true,
+     initial_capital = 100000, default_qty_type = strategy.fixed, default_qty_value = 1, pyramiding = 0,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0, slippage = 0,
+     process_orders_on_close = false, calc_on_every_tick = false, max_bars_back = 2000)
+
+if timeframe.period != "5"
+    runtime.error("Use a 5-minute chart. The rule is defined on 5-minute bars.")
+
+// ---------------------------------------------------------------- inputs
+fromDate  = input.time(timestamp("2017-01-01T00:00:00"), "Test from")
+toDate    = input.time(timestamp("2026-11-27T23:59:00"), "Test to")
+slipPts   = input.float(1.0, "Slippage per side (points), for the R table", minval = 0)
+spreadPts = input.float(1.0, "Spread per trade (points), for the R table", minval = 0)
+showLines = input.bool(true, "Show EMA16, 8-bar channel and noise band")
+
+// ---------------------------------------------------------------- fixed numbers from the source
+TZ       = "America/New_York"
+EMA_LEN  = 16
+CH_LEN   = 8
+ER_LEN   = 20
+ER_MIN   = 0.40
+ATR_LEN  = 14
+BAND_N   = 14
+STOP_M   = 2.0
+TRAIL_M  = 3.5
+NSLOT    = 78          // 5-minute bars 9:30 .. 15:55
+
+// ---------------------------------------------------------------- indicators (around the clock, as the chart has them)
+ema   = ta.ema(close, EMA_LEN)
+hh    = ta.highest(high, CH_LEN)[1]
+ll    = ta.lowest(low, CH_LEN)[1]
+path  = math.sum(math.abs(close - close[1]), ER_LEN)
+er    = path > 0 ? math.abs(close - close[ER_LEN]) / path : 0.0
+atr   = ta.sma(ta.tr(true), ATR_LEN)
+
+// ---------------------------------------------------------------- clock (New York)
+startMin = hour(time, TZ) * 60 + minute(time, TZ)     // bar start
+endMin   = startMin + 5                                // bar end = open of the next bar
+isRTH    = startMin >= 570 and startMin < 960          // 9:30 .. 15:55 bars
+slot     = int((startMin - 570) / 5)                   // 0 = the 9:30 bar
+
+// ---------------------------------------------------------------- noise band history
+var float          O         = na                       // today's 9:30 open
+var float          P         = na                       // 16:00 close of the previous complete session
+var float          close1600 = na
+var array<float>   today     = array.new_float(NSLOT, na)
+var matrix<float>  hist      = matrix.new<float>(0, NSLOT)
+var bool           armed     = true
+
+newSession = isRTH and startMin == 570
+if newSession
+    // close the previous session: into the history only if (nearly) complete
+    int filled = 0
+    for k = 0 to NSLOT - 1
+        if not na(today.get(k))
+            filled += 1
+    if filled >= 70 and not na(close1600)
+        hist.add_row(hist.rows(), array.copy(today))
+        if hist.rows() > BAND_N
+            hist.remove_row(0)
+        P := close1600
+    today := array.new_float(NSLOT, na)
+    close1600 := na
+    O := open
+    armed := true                                      // a new day rearms
+
+if isRTH and not na(O)
+    today.set(slot, math.abs(close / O - 1))
+    if startMin == 955
+        close1600 := close
+
+// mean move at this clock time over the previous 14 sessions
+float m = na
+if isRTH and hist.rows() == BAND_N
+    float s = 0.0
+    int   n = 0
+    for r = 0 to BAND_N - 1
+        v = hist.get(r, slot)
+        if not na(v)
+            s += v
+            n += 1
+    m := n == BAND_N ? s / n : na
+up = not na(m) and not na(P) and not na(O) ? math.max(O, P) * (1 + m) : na
+dn = not na(m) and not na(P) and not na(O) ? math.min(O, P) * (1 - m) : na
+
+// ---------------------------------------------------------------- signals
+longSig  = close > ema and ema > ema[3] and close > hh and er > ER_MIN and not na(up) and close > up
+shortSig = close < ema and ema < ema[3] and close < ll and er > ER_MIN and not na(dn) and close < dn
+inWindow = endMin >= 580 and endMin <= 895            // entry 9:40 .. 14:55
+inTest   = time >= fromDate and time <= toDate
+
+// ---------------------------------------------------------------- trade state
+var float sigATR  = na
+var float riskPts = na
+var float stopLvl = na
+var float ext     = na
+var int   nClosed = 0
+var array<float> riskArr = array.new_float()
+
+// an exit disarms; a close inside the 8-bar channel while flat rearms (that bar gives no signal)
+justArmed = false
+if strategy.closedtrades > nClosed
+    nClosed := strategy.closedtrades
+    armed := false
+flat = strategy.position_size == 0
+if flat and not armed and close >= ll and close <= hh
+    armed := true
+    justArmed := true
+
+// BACKTEST ONLY: no orders at all on realtime bars
+if barstate.isrealtime
+    strategy.cancel_all()
+
+canEnter = not barstate.isrealtime and inTest and isRTH and flat and armed and not justArmed and inWindow and atr > 0
+if canEnter and (longSig or shortSig)
+    sigATR := atr
+    riskArr.push(STOP_M * atr)                         // one risk per entry, also if the stop is hit in the entry bar
+    if longSig
+        strategy.entry("Long", strategy.long)
+        strategy.exit("Stop L", "Long", loss = STOP_M * atr / syminfo.mintick)
+    else
+        strategy.entry("Short", strategy.short)
+        strategy.exit("Stop S", "Short", loss = STOP_M * atr / syminfo.mintick)
+
+// position management at each 5-minute close
+inPos    = strategy.position_size != 0
+firstBar = inPos and strategy.position_size[1] == 0
+if not barstate.isrealtime and inPos
+    isLong = strategy.position_size > 0
+    if firstBar
+        riskPts := STOP_M * sigATR
+        stopLvl := isLong ? strategy.position_avg_price - riskPts : strategy.position_avg_price + riskPts
+        ext := isLong ? high : low
+    else
+        ext := isLong ? math.max(ext, high) : math.min(ext, low)
+    stopLvl := isLong ? math.max(stopLvl, ext - TRAIL_M * atr) : math.min(stopLvl, ext + TRAIL_M * atr)
+    if isLong
+        strategy.exit("Stop L", "Long", stop = stopLvl)
+    else
+        strategy.exit("Stop S", "Short", stop = stopLvl)
+    if startMin == 950                                 // bar 15:50-15:55: flat at the 15:55 open
+        strategy.close_all(comment = "15:55")
+
+// ---------------------------------------------------------------- lines
+plot(showLines ? ema : na, "EMA16", color.new(#E9BB55, 0), 2)
+plot(showLines and isRTH ? hh : na, "8-bar high", color.new(#9BA1AA, 30), 1, plot.style_stepline)
+plot(showLines and isRTH ? ll : na, "8-bar low", color.new(#9BA1AA, 30), 1, plot.style_stepline)
+plot(showLines and isRTH ? up : na, "Noise band up", color.new(#8F86D9, 0), 2, plot.style_stepline)
+plot(showLines and isRTH ? dn : na, "Noise band down", color.new(#8F86D9, 0), 2, plot.style_stepline)
+plot(inPos ? stopLvl : na, "Stop", color.new(#FF2B2B, 0), 2, plot.style_linebr)
+
+// ---------------------------------------------------------------- R table (net of the cost inputs)
+if barstate.islastconfirmedhistory or (barstate.islast and not barstate.isrealtime)
+    int   n = 0
+    int   wins = 0
+    float sumR = 0.0
+    float gw = 0.0
+    float gl = 0.0
+    int   cnt = math.min(strategy.closedtrades, riskArr.size())
+    for i = 0 to math.max(cnt - 1, 0)
+        if i >= cnt
+            break
+        dir = strategy.closedtrades.size(i) > 0 ? 1.0 : -1.0
+        pts = (strategy.closedtrades.exit_price(i) - strategy.closedtrades.entry_price(i)) * dir - 2 * slipPts - spreadPts
+        r = pts / riskArr.get(i)
+        n += 1
+        sumR += r
+        if r > 0
+            wins += 1
+            gw += r
+        else
+            gl -= r
+    t = table.new(position.top_right, 2, 7, bgcolor = color.new(#14171C, 5), border_color = #2A2F36, border_width = 1)
+    t.cell(0, 0, "BACKTEST ONLY", text_color = #FF2B2B, text_size = size.small)
+    t.cell(1, 0, "net R after cost inputs", text_color = color.silver, text_size = size.small)
+    t.cell(0, 1, "Trades", text_color = color.silver, text_size = size.small)
+    t.cell(1, 1, str.tostring(n), text_color = color.white, text_size = size.small)
+    t.cell(0, 2, "Win rate", text_color = color.silver, text_size = size.small)
+    t.cell(1, 2, n > 0 ? str.tostring(100.0 * wins / n, "#.0") + "%" : "-", text_color = color.white, text_size = size.small)
+    t.cell(0, 3, "Mean R per trade", text_color = color.silver, text_size = size.small)
+    t.cell(1, 3, n > 0 ? str.tostring(sumR / n, "#.000") : "-", text_color = color.white, text_size = size.small)
+    t.cell(0, 4, "Sum of R", text_color = color.silver, text_size = size.small)
+    t.cell(1, 4, str.tostring(sumR, "#.0"), text_color = color.white, text_size = size.small)
+    t.cell(0, 5, "Profit factor (R)", text_color = color.silver, text_size = size.small)
+    t.cell(1, 5, gl > 0 ? str.tostring(gw / gl, "#.00") : "-", text_color = color.white, text_size = size.small)
+    t.cell(0, 6, "Not financial advice", text_color = color.gray, text_size = size.tiny)
+    t.cell(1, 6, "Measurement: github.com/nullius-research", text_color = color.gray, text_size = size.tiny)

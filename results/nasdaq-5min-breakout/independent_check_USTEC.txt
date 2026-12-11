@@ -1,0 +1,5 @@
+run01 trades 1466, check trades 1466, same date/time/side 1466, only run01 0, only check 0
+net R difference on matched trades: max 8.88e-16, trades with diff > 1e-6: 0
+same exit type: 1.0000
+P1: run01 402 trades sum +26.07 R | check 402 trades sum +26.07 R
+P2: run01 1064 trades sum +150.74 R | check 1064 trades sum +150.74 R

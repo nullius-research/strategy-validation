@@ -1,0 +1,23 @@
+OK   EMA16 standard
+OK   ATR simple average
+OK   ER20
+OK   8-bar channel excludes signal bar
+OK   long without hits exits at 15:55
+OK   trail updates on the 5-minute boundary and stops at 113
+OK   no trail: same path to 15:55
+OK   gap through the stop fills at the open
+OK   stop inside the entry minute fills at the stop
+OK   short stop triggers on ask (bid + spread)
+OK   short not stopped when ask stays below the stop
+OK   rearm: signals right after an exit are skipped until an inside close; new day resets
+OK   rearm: entry after the inside close
+OK   no rearm (third-party rebuild): re-entry on the next signal while flat
+OK   window K3 A: no entry at 9:35 or 15:00
+OK   window K3 B: entry at 15:00
+OK   noise band: max(O, P) x (1 + m) over the previous 14 sessions
+OK   noise band needs 14 previous sessions
+OK   signal bar = 5-minute bar ending at the boundary
+OK   EMA runs through the night (bars per day > 78)
+OK   table equals a direct walk
+OK   R = 2 x ATR of the signal bar
+SELFTEST PASS

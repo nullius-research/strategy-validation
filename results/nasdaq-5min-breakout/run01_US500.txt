@@ -1,0 +1,103 @@
+Test Y run 01, US500, slippage 0.25 pt per side, spread from data, nulls 10000 runs, seeds 41/42
+valid days 2333, 2017-03-21 .. 2026-11-25
+
+=== P1 2017-01-01 .. 2019-12-31: valid days with band 585 ===
+CONTROLS: Null A mean -0.1844 R (p95 -0.0782), sum median -65.5 R, max +37.6 R | Null B mean -0.2570 R (p95 -0.1445)
+RULE: trades 356, mean net R -0.1479, sum -52.6 R | percentile Null A 71.2, Null B 94.5
+  winrate 0.303 (0.258-0.353); mean R CI -0.3008 .. +0.0152; PF 0.779 CI 0.576 .. 1.025
+  median trade -0.941 R; avg win 1.714 R; avg loss -0.959 R
+  exits: initial stop 0.452, trail 0.489, 15:55 0.059
+  median stop 4.47 pt (= 1 R); costs median 0.201 R per trade
+  cost levels: none +0.0772; slip 0x -0.0228; 2x -0.2729; K7 B (spread + 0.25) -0.1479; K7 C (0.375 per side, no spread) -0.1104
+  without best 5%: -131.3 R; longest losing streak 12; longest without new high 860 days
+  long: 193 trades, mean -0.1847 R, sum -35.6 R, PF 0.717
+  short: 163 trades, mean -0.1042 R, sum -17.0 R, PF 0.848
+  year | trades | sum R | mean R | PF
+  2017 | 57 | -9.4 | -0.1646 | 0.774 | under 100: insufficient
+  2018 | 149 | -21.1 | -0.1413 | 0.791
+  2019 | 150 | -22.2 | -0.1480 | 0.767
+  variants (not decisive): trades | mean R | sum R | PF
+  K4B_no_trail: 342 | -0.0314 | -10.7 | 0.959
+  K2B_rearm_band: 343 | -0.1319 | -45.2 | 0.802
+  K3B_window_alt: 343 | -0.1657 | -56.8 | 0.752
+  K5B_no_band: 657 | -0.1867 | -122.7 | 0.724
+  K5B_no_band_no_er: 1745 | -0.2258 | -394.0 | 0.667
+  K1B_alt: 455 | -0.1153 | -52.4 | 0.824
+
+=== P2 2020-01-02 .. 2026-11-27: valid days with band 1682 ===
+CONTROLS: Null A mean +0.0075 R (p95 +0.0762), sum median +8.6 R, max +190.6 R | Null B mean -0.0411 R (p95 +0.0299)
+RULE: trades 1045, mean net R +0.1145, sum +119.6 R | percentile Null A 99.5, Null B 100.0
+  winrate 0.373 (0.344-0.403); mean R CI +0.0147 .. +0.2157; PF 1.212 CI 1.026 .. 1.416
+  median trade -0.589 R; avg win 1.752 R; avg loss -0.861 R
+  exits: initial stop 0.376, trail 0.486, 15:55 0.138
+  median stop 10.70 pt (= 1 R); costs median 0.071 R per trade
+  cost levels: none +0.1958; slip 0x +0.1677; 2x +0.0613; K7 B (spread + 0.25) +0.1145; K7 C (0.375 per side, no spread) +0.1160
+  without best 5%: -146.0 R; longest losing streak 9; longest without new high 317 days
+  long: 552 trades, mean +0.1432 R, sum +79.0 R, PF 1.281
+  short: 493 trades, mean +0.0824 R, sum +40.6 R, PF 1.144
+  year | trades | sum R | mean R | PF
+  2020 | 125 | +7.7 | +0.0616 | 1.104
+  2021 | 144 | +29.0 | +0.2015 | 1.408
+  2022 | 165 | +31.1 | +0.1887 | 1.362
+  2023 | 152 | +8.1 | +0.0533 | 1.099
+  2024 | 164 | +20.0 | +0.1218 | 1.221
+  2025 | 156 | -7.2 | -0.0460 | 0.919
+  2026 | 139 | +30.9 | +0.2223 | 1.428
+  variants (not decisive): trades | mean R | sum R | PF
+  K4B_no_trail: 1005 | +0.1508 | +151.5 | 1.235
+  K2B_rearm_band: 1005 | +0.1279 | +128.6 | 1.238
+  K3B_window_alt: 1005 | +0.1396 | +140.3 | 1.267
+  K5B_no_band: 2002 | +0.0345 | +69.0 | 1.060
+  K5B_no_band_no_er: 4766 | +0.0074 | +35.4 | 1.013
+  K1B_alt: 1358 | +0.1264 | +171.7 | 1.234
+
+=== P2a 2020-01-02 .. 2025-12-31: valid days with band 1456 ===
+CONTROLS: Null A mean +0.0032 R (p95 +0.0771), sum median +2.8 R, max +185.7 R | Null B mean -0.0420 R (p95 +0.0369)
+RULE: trades 906, mean net R +0.0979, sum +88.7 R | percentile Null A 98.1, Null B 99.7
+  winrate 0.369 (0.338-0.401); mean R CI -0.0060 .. +0.2077; PF 1.180 CI 0.990 .. 1.402
+  median trade -0.597 R; avg win 1.738 R; avg loss -0.860 R
+  exits: initial stop 0.376, trail 0.482, 15:55 0.141
+  median stop 10.16 pt (= 1 R); costs median 0.073 R per trade
+  cost levels: none +0.1827; slip 0x +0.1536; 2x +0.0423; K7 B (spread + 0.25) +0.0979; K7 C (0.375 per side, no spread) +0.0992
+  without best 5%: -133.9 R; longest losing streak 9; longest without new high 281 days
+  long: 474 trades, mean +0.1411 R, sum +66.9 R, PF 1.278
+  short: 432 trades, mean +0.0505 R, sum +21.8 R, PF 1.087
+  year | trades | sum R | mean R | PF
+  2020 | 125 | +7.7 | +0.0616 | 1.104
+  2021 | 144 | +29.0 | +0.2015 | 1.408
+  2022 | 165 | +31.1 | +0.1887 | 1.362
+  2023 | 152 | +8.1 | +0.0533 | 1.099
+  2024 | 164 | +20.0 | +0.1218 | 1.221
+  2025 | 156 | -7.2 | -0.0460 | 0.919
+  variants (not decisive): trades | mean R | sum R | PF
+  K4B_no_trail: 872 | +0.1343 | +117.1 | 1.207
+  K2B_rearm_band: 873 | +0.1117 | +97.5 | 1.207
+  K3B_window_alt: 872 | +0.1260 | +109.9 | 1.239
+  K5B_no_band: 1743 | +0.0324 | +56.4 | 1.056
+  K5B_no_band_no_er: 4129 | +0.0114 | +46.9 | 1.020
+  K1B_alt: 1182 | +0.1168 | +138.0 | 1.215
+
+=== P2b 2026-01-02 .. 2026-11-27: valid days with band 226 ===
+CONTROLS: Null A mean +0.0261 R (p95 +0.2135), sum median +3.5 R, max +57.1 R | Null B mean -0.0394 R (p95 +0.1369)
+RULE: trades 139, mean net R +0.2223, sum +30.9 R | percentile Null A 95.8, Null B 99.3
+  winrate 0.403 (0.325-0.486); mean R CI -0.0625 .. +0.5555; PF 1.428 CI 0.892 .. 2.180
+  median trade -0.589 R; avg win 1.840 R; avg loss -0.869 R
+  exits: initial stop 0.374, trail 0.511, 15:55 0.115
+  median stop 14.61 pt (= 1 R); costs median 0.055 R per trade
+  cost levels: none +0.2815; slip 0x +0.2593; 2x +0.1853; K7 B (spread + 0.25) +0.2223; K7 C (0.375 per side, no spread) +0.2260
+  without best 5%: -12.1 R; longest losing streak 5; longest without new high 92 days
+  long: 78 trades, mean +0.1555 R, sum +12.1 R, PF 1.303  (under 100: insufficient)
+  short: 61 trades, mean +0.3077 R, sum +18.8 R, PF 1.584  (under 100: insufficient)
+  year | trades | sum R | mean R | PF
+  2026 | 139 | +30.9 | +0.2223 | 1.428
+  variants (not decisive): trades | mean R | sum R | PF
+  K4B_no_trail: 133 | +0.2584 | +34.4 | 1.437
+  K2B_rearm_band: 132 | +0.2351 | +31.0 | 1.454
+  K3B_window_alt: 133 | +0.2291 | +30.5 | 1.458
+  K5B_no_band: 259 | +0.0486 | +12.6 | 1.088
+  K5B_no_band_no_er: 637 | -0.0180 | -11.5 | 0.967
+  K1B_alt: 176 | +0.1912 | +33.6 | 1.364
+
+=== VERDICT (decisive periods P1 and P2, K6 C) ===
+P1: C1 PF 0.779 (CI up 1.025 vs 1.40) FALSIFIED; C2 mean -0.1479 (CI up +0.0152 vs +0.193) FALSIFIED; C3 pct A 71.2 B 94.5 FALSIFIED; C4 years <= 0: [2018, 2019] FALSIFIED
+P2: C1 PF 1.212 (CI up 1.416 vs 1.40) stands; C2 mean +0.1145 (CI up +0.2157 vs +0.193) stands; C3 pct A 99.5 B 100.0 stands; C4 years <= 0: [2025] FALSIFIED
