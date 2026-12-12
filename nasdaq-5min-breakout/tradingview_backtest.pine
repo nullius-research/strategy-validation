@@ -9,6 +9,12 @@
 // published measurement, not a trading system. A measurement, not a recommendation. Not financial advice.
 // Test it yourself and make your own judgment and decision.
 //
+// READ THIS FIRST (from the measurement of Null Test 32):
+//   - 2017 to 2019 did not hold up: profit factor 1.11, 95% interval 0.85 to 1.45, so losing is inside the interval.
+//     2017 itself lost money.
+//   - The profit depends on the best 5% of trades. Without them: -78.0 R (2017-2019) and -106.2 R (2020-2026).
+//   - The realtime block below is a courtesy, not a lock: anyone can remove it. The numbers above stay the same.
+//
 // Rule (hypothesis v1.0, choices K1 A, K2 A, K3 A, K4 A), on a 5-minute chart, New York time:
 //   Long when all five hold at a 5-minute close (short mirrored):
 //   1. close > EMA16 and EMA16 > EMA16 three bars earlier

@@ -72,6 +72,8 @@ At the claim's cost level (0.25 point plus 0.125 commission per side, no spread,
 
 `nasdaq-5min-breakout/tradingview_backtest.pine` is the same rule as a TradingView strategy, for checking this measurement on your own data. It places no orders on realtime bars and has no alerts: it is a research tool, not a trading system. It will not match these trades one for one: it uses your chart's 5-minute bars and TradingView's intrabar assumptions instead of a minute-by-minute bid path with the real spread. Slippage is 4 ticks per side by default (1 point on Nasdaq 100 futures); the table on the chart shows net R after slippage and a spread input.
 
+Read this before using it: 2017 to 2019 did not hold up (profit factor 1.11, 95% interval 0.85 to 1.45, 2017 itself negative), and the profit depends on the best 5% of trades (without them -78.0 R before 2020 and -106.2 R after). The realtime block in the script is a courtesy, not a lock: it can be removed by anyone, and the numbers stay the same.
+
 ## Read this before you draw a conclusion
 
 The rules come from a summary that was on screen for a few seconds, not from the full document behind it; two points needed an interpretation (rearm, noise band clock time), fixed in advance. Our data is a CFD with spread, the claim used futures. P2 is the period in which the rule was chosen; P1 is the only part outside that search, and there the result is small and its interval includes zero.
