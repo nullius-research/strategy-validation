@@ -66,6 +66,7 @@ At the claim's cost level (0.25 point plus 0.125 commission per side, no spread,
 - Variants fixed in advance (K1 B third-party rebuild, K2 B rearm on the band, K3 B later window, K4 B no trail, K5 B no band, and no band and no ER) are in `run01_USTEC.txt`; none decides.
 - Independent check (`independent_check_USTEC.txt`): a second program with no shared code finds the same 1,466 trades, same day, time, direction and exit type; largest difference in R 8.9e-16.
 - MetaTrader 5 check: an EA written from the same hypothesis, run in the MT5 Strategy Tester on 2018 to 2025 (`mt5_trades_2018_2025.csv`): 1,217 trades, +143.4 R, profit factor 1.222, against 1,216 trades, +142.6 R, 1.221 in Python on the same years; 1,214 trades match. `mt5_trades_2025-03_2025-12.csv`: a first check, 117 of 117 identical. The tester hung on any start date in 2017, also with other EAs, so this check starts in 2018.
+- Real ticks (`mt5_trades_2024_2025_realticks.csv`): the same EA in the MT5 Strategy Tester on 2024 to 2025 with "every tick based on real ticks": 296 trades, all identical to the 1-minute OHLC run (day, entry, direction, exit type, exit time); R per trade on average 0.0015 lower, never higher; +52.6 R against +53.1 R. Columns as in the other MT5 files; `r_after_slip` adds 1 point of slippage per side after the run.
 - All trades: `trades_USTEC.csv`, `trades_US500.csv` (period, date, entry time New York, side, risk in points, gross points, spread, exit time, exit type, net R).
 
 ## TradingView version (backtest only)
@@ -73,6 +74,10 @@ At the claim's cost level (0.25 point plus 0.125 commission per side, no spread,
 `nasdaq-5min-breakout/tradingview_backtest.pine` is the same rule as a TradingView strategy, for checking this measurement on your own data. It places no orders on realtime bars and has no alerts: it is a research tool, not a trading system. It will not match these trades one for one: it uses your chart's 5-minute bars and TradingView's intrabar assumptions instead of a minute-by-minute bid path with the real spread. Slippage is 4 ticks per side by default (1 point on Nasdaq 100 futures); the table on the chart shows net R after slippage and a spread input.
 
 Read this before using it: 2017 to 2019 did not hold up (profit factor 1.11, 95% interval 0.85 to 1.45, 2017 itself negative), and the profit depends on the best 5% of trades (without them -78.0 R before 2020 and -106.2 R after). The realtime block in the script is a courtesy, not a lock: it can be removed by anyone, and the numbers stay the same.
+
+## MetaTrader 5 version (backtest only)
+
+`nasdaq-5min-breakout/mt5_backtest/NT32_Nasdaq5min_Breakout_backtest.ex5` (v1.06, SHA-256 5745751c4ca3d5e77bbaf9bcaba7ca08f78103e318a4e3e99b9a894403033125) is the EA behind the MT5 checks above, compiled. It runs only in the Strategy Tester: on a live or demo chart it stops at start ("initializing ... failed with code 1"). Copy it to `MQL5\Experts`, choose a Nasdaq 100 CFD, M1 or M5, model "1 minute OHLC" or "every tick based on real ticks". Your broker's prices, spread and trading hours differ from ours, so your trades will differ too. It is a research tool to check this measurement, not a trading system.
 
 ## Read this before you draw a conclusion
 
