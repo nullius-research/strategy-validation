@@ -1,0 +1,33 @@
+P: 2053 trades, win 32.6% (95% 30.6-34.6), break-even 37.1%, mean -0.1367 R (95% -0.1969 to -0.0772), PF 0.818 (0.745-0.894), pct Null A 32.4 (median -0.1242, p95 -0.0795), Null B 70.6 (median -0.1497, p95 -0.1109, fill 0.93)
+Pa: 1453 trades, win 32.6% (95% 30.3-35.1), break-even 37.0%, mean -0.1300 R (95% -0.2012 to -0.0583), PF 0.826 (0.739-0.919)
+Pb: 586 trades, win 32.9% (95% 29.3-36.8), break-even 37.6%, mean -0.1394 R (95% -0.2509 to -0.0224), PF 0.816 (0.686-0.969)
+P months: 120, mean -2.34% (95% -3.41 to -1.30), median -2.13%, best +10.28%, worst -18.65%, above 0: 35.8%, at least 24%: 0
+VERDICT P: C1 falsified; C2 falsified; C3 falsified
+funnel signal only: 2571 trades, win 31.8% (95% 30.0-33.6), break-even 37.1%, mean -0.1581 R, PF 0.792
+funnel signal + trend: 2074 trades, win 32.4% (95% 30.4-34.4), break-even 37.2%, mean -0.1445 R, PF 0.808
+funnel signal + trend + RSI (rule): 2053 trades, win 32.6% (95% 30.6-34.6), break-even 37.1%, mean -0.1367 R, PF 0.818
+K1 B (averages rising): 2053 trades, win 32.6% (95% 30.6-34.6), break-even 37.1%, mean -0.1367 R, PF 0.818
+K2 B (textbook engulfing): 2050 trades, win 32.3% (95% 30.4-34.4), break-even 37.2%, mean -0.1444 R, PF 0.808
+K4 B (every signal): 3189 trades, win 32.4% (95% 30.8-34.0), break-even 37.3%, mean -0.1472 R, PF 0.805
+K5 B (8:30-12:00): 1805 trades, win 32.9% (95% 30.7-35.1), break-even 37.5%, mean -0.1383 R, PF 0.816
+K9 B (RSI only above 50): 2053 trades, win 32.6% (95% 30.6-34.6), break-even 37.1%, mean -0.1367 R, PF 0.818
+v1.1 costs (spread + 0.1 pip slippage, no commission): 2053 trades, win 32.6% (95% 30.6-34.7), break-even 33.8%, mean -0.0356 R, PF 0.948
+K7 B (spread only): 2053 trades, win 33.1% (95% 31.1-35.2), break-even 33.5%, mean -0.0113 R, PF 0.983
+K7 C (no costs): 2053 trades, win 33.4% (95% 31.4-35.5), break-even 33.5%, mean -0.0021 R, PF 0.997
+slippage 0 pip: 2053 trades, win 33.1% (95% 31.1-35.1), break-even 36.8%, mean -0.1124 R, PF 0.847
+slippage 0.2 pip: 2054 trades, win 32.1% (95% 30.1-34.1), break-even 37.4%, mean -0.1607 R, PF 0.790
+option C (fixed 0.8 pip spread + 0.1 pip slippage): 2056 trades, win 29.2% (95% 27.3-31.2), break-even 33.8%, mean -0.1366 R, PF 0.810
+year 2017: 210 trades, win 31.0%, mean -0.1886 R, sum -39.6 R
+year 2018: 199 trades, win 31.7%, mean -0.1534 R, sum -30.5 R
+year 2019: 215 trades, win 33.0%, mean -0.1770 R, sum -38.1 R
+year 2020: 221 trades, win 33.0%, mean -0.1053 R, sum -23.3 R
+year 2021: 206 trades, win 35.0%, mean -0.0518 R, sum -10.7 R
+year 2022: 210 trades, win 33.8%, mean -0.0652 R, sum -13.7 R
+year 2023: 192 trades, win 30.7%, mean -0.1724 R, sum -33.1 R
+year 2024: 198 trades, win 31.8%, mean -0.1799 R, sum -35.6 R
+year 2025: 212 trades, win 35.8%, mean -0.0417 R, sum -8.8 R
+year 2026: 190 trades, win 29.5%, mean -0.2482 R, sum -47.2 R
+long: 1056 trades, win 33.2%, mean -0.1228 R
+short: 997 trades, win 31.9%, mean -0.1513 R
+engulfing: 1952 trades, win 32.5%, mean -0.1407 R
+three-line strike only: 101 trades, win 34.7%, mean -0.0592 R

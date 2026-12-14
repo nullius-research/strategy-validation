@@ -1,0 +1,25 @@
+OK   summer: server 16:00 -> London 14:00
+OK   winter: server 16:00 -> London 14:00
+OK   US DST, UK not yet (20 Mar 2024): server 16:00 -> London 13:00
+OK   server 09:00 -> London 07:00 (window start)
+OK   SMMA seeded with SMA, then RMA
+OK   RSI of a rising series = 100
+OK   RSI of an alternating series about 50
+OK   engulfing long: open<=prev close, open<prev open, close>prev open
+OK   no engulfing when open above prev open
+OK   three-line strike long after three falling candles
+OK   three-line strike short after three rising candles
+OK   K2 B excludes a green previous candle, K2 A does not
+OK   long: stop and target in one minute counts as stop (-1 R)
+OK   long: target = +2 R
+OK   long: open below the stop exits at that open (-2 R)
+OK   long Friday cut: pays spread and 2x slippage (-0.12 R)
+OK   short Friday cut: pays spread at exit and 2x slippage (-0.12 R)
+OK   commission 0.7 pip on D = 10 pips adds -0.07 R (-0.19 R)
+OK   short target needs ask <= target (low 0.9975 + 0.0001 <= 0.9980)
+OK   one position at a time and one trade per day
+OK   K4 B: every signal, one position at a time
+OK   window A: first candle 7:00, last 12:00 London
+OK   window A: 61 candles per weekday
+OK   cut flag set at Friday 21:00 London
+SELFTEST PASS

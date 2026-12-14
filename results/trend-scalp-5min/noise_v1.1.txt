@@ -1,0 +1,29 @@
+set  0: trades 1271, mean -0.1835 R, win 0.276, pct Null A 1.8, Null B 5.1 (fill 0.91)
+set  1: trades 1260, mean -0.0295 R, win 0.326, pct Null A 96.4, Null B 71.7 (fill 0.93)
+set  2: trades 1243, mean -0.1105 R, win 0.300, pct Null A 55.5, Null B 40.2 (fill 0.93)
+set  3: trades 1270, mean -0.0892 R, win 0.308, pct Null A 62.9, Null B 57.6 (fill 0.91)
+set  4: trades 1263, mean -0.0333 R, win 0.327, pct Null A 96.0, Null B 53.8 (fill 0.91)
+set  5: trades 1264, mean -0.0654 R, win 0.315, pct Null A 86.4, Null B 67.8 (fill 0.91)
+set  6: trades 1269, mean -0.0891 R, win 0.307, pct Null A 84.5, Null B 18.0 (fill 0.91)
+set  7: trades 1285, mean -0.0464 R, win 0.321, pct Null A 78.0, Null B 68.0 (fill 0.92)
+set  8: trades 1262, mean -0.0837 R, win 0.309, pct Null A 38.6, Null B 74.7 (fill 0.91)
+set  9: trades 1273, mean -0.1403 R, win 0.290, pct Null A 16.6, Null B 27.9 (fill 0.91)
+set 10: trades 1265, mean -0.1606 R, win 0.283, pct Null A 10.6, Null B 30.6 (fill 0.91)
+set 11: trades 1284, mean -0.1260 R, win 0.296, pct Null A 80.2, Null B 61.9 (fill 0.91)
+set 12: trades 1261, mean -0.0555 R, win 0.318, pct Null A 91.6, Null B 62.3 (fill 0.92)
+set 13: trades 1269, mean -0.0706 R, win 0.314, pct Null A 63.7, Null B 53.8 (fill 0.91)
+set 14: trades 1281, mean -0.0863 R, win 0.308, pct Null A 11.8, Null B 74.1 (fill 0.90)
+set 15: trades 1250, mean -0.0488 R, win 0.321, pct Null A 79.2, Null B 96.3 (fill 0.92)
+set 16: trades 1264, mean -0.0875 R, win 0.308, pct Null A 53.1, Null B 39.4 (fill 0.91)
+set 17: trades 1264, mean -0.1282 R, win 0.294, pct Null A 15.6, Null B 24.3 (fill 0.91)
+set 18: trades 1257, mean -0.0981 R, win 0.304, pct Null A 55.5, Null B 10.8 (fill 0.92)
+set 19: trades 1264, mean -0.0966 R, win 0.305, pct Null A 29.8, Null B 77.8 (fill 0.92)
+set 20: trades 1260, mean -0.0554 R, win 0.317, pct Null A 79.4, Null B 82.8 (fill 0.92)
+set 21: trades 1287, mean -0.0650 R, win 0.315, pct Null A 62.2, Null B 76.0 (fill 0.91)
+set 22: trades 1236, mean -0.1062 R, win 0.301, pct Null A 32.2, Null B 90.1 (fill 0.92)
+set 23: trades 1275, mean -0.0580 R, win 0.318, pct Null A 57.8, Null B 51.3 (fill 0.92)
+mean percentile Null A 55.8 (above 95: 2), Null B 54.8 (above 95: 1); median trades 1264 -> PASS
+
+real	1m57.217s
+user	1m55.202s
+sys	0m0.369s
