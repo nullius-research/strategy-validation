@@ -1,0 +1,30 @@
+set  1: trades  402  win  64.2%  PF  1.11  mean +0.120%  A med +0.033% pct  71.5  B med -0.022% pct  87.5  C med +0.221% pct  23.4
+set  2: trades  366  win  62.6%  PF  1.04  mean +0.042%  A med +0.045% pct  49.4  B med +0.035% pct  52.1  C med +0.122% pct  29.2
+set  3: trades  398  win  64.8%  PF  1.22  mean +0.213%  A med +0.009% pct  91.2  B med +0.089% pct  85.5  C med +0.007% pct  93.7
+set  4: trades  397  win  62.7%  PF  1.01  mean +0.018%  A med +0.013% pct  51.7  B med +0.005% pct  53.9  C med +0.034% pct  45.5
+set  5: trades  280  win  65.0%  PF  1.36  mean +0.332%  A med +0.216% pct  75.5  B med +0.225% pct  76.8  C med +0.452% pct  22.2
+set  6: trades  333  win  64.6%  PF  0.96  mean -0.045%  A med +0.097% pct  20.6  B med +0.032% pct  28.4  C med +0.308% pct   1.1
+set  7: trades  312  win  62.5%  PF  0.91  mean -0.128%  A med +0.089% pct  10.5  B med +0.108% pct   4.8  C med -0.001% pct  21.9
+set  8: trades  386  win  62.7%  PF  1.04  mean +0.050%  A med +0.078% pct  43.9  B med +0.008% pct  62.8  C med +0.110% pct  32.2
+set  9: trades  363  win  62.3%  PF  0.98  mean -0.021%  A med +0.021% pct  39.5  B med +0.008% pct  41.4  C med +0.155% pct  14.1
+set 10: trades  333  win  62.2%  PF  1.10  mean +0.113%  A med +0.110% pct  50.5  B med +0.069% pct  62.0  C med +0.181% pct  33.2
+set 11: trades  364  win  66.5%  PF  1.31  mean +0.304%  A med +0.086% pct  91.8  B med +0.092% pct  95.5  C med +0.150% pct  84.2
+set 12: trades  406  win  62.6%  PF  1.14  mean +0.160%  A med -0.003% pct  85.5  B med +0.010% pct  88.6  C med +0.044% pct  79.6
+set 13: trades  329  win  65.7%  PF  1.14  mean +0.157%  A med +0.073% pct  69.2  B med +0.034% pct  81.6  C med +0.283% pct  20.1
+set 14: trades  317  win  61.8%  PF  1.10  mean +0.108%  A med +0.157% pct  37.6  B med +0.083% pct  56.0  C med +0.237% pct  22.6
+set 15: trades  359  win  62.4%  PF  1.02  mean +0.022%  A med +0.028% pct  48.8  B med +0.041% pct  44.2  C med +0.053% pct  43.6
+set 16: trades  318  win  67.0%  PF  1.01  mean +0.015%  A med +0.141% pct  23.6  B med +0.115% pct  23.7  C med +0.133% pct  21.4
+set 17: trades  339  win  67.3%  PF  1.23  mean +0.246%  A med +0.133% pct  75.3  B med +0.085% pct  89.5  C med +0.279% pct  40.5
+set 18: trades  283  win  66.1%  PF  1.47  mean +0.390%  A med +0.201% pct  85.8  B med +0.191% pct  92.3  C med +0.272% pct  75.6
+set 19: trades  274  win  60.9%  PF  0.93  mean -0.083%  A med +0.204% pct   8.0  B med +0.071% pct  16.3  C med +0.345% pct   0.6
+set 20: trades  339  win  63.7%  PF  1.04  mean +0.051%  A med +0.154% pct  27.0  B med +0.150% pct  22.4  C med +0.186% pct  18.9
+set 21: trades  363  win  62.8%  PF  0.83  mean -0.237%  A med +0.003% pct   8.4  B med -0.032% pct   6.8  C med +0.105% pct   0.9
+set 22: trades  390  win  60.5%  PF  1.01  mean +0.008%  A med +0.088% pct  32.4  B med +0.009% pct  49.8  C med +0.095% pct  26.2
+set 23: trades  347  win  61.1%  PF  0.98  mean -0.025%  A med +0.090% pct  25.9  B med +0.042% pct  31.3  C med +0.152% pct  12.4
+set 24: trades  306  win  59.8%  PF  0.99  mean -0.013%  A med +0.173% pct  16.0  B med +0.095% pct  22.8  C med +0.319% pct   1.9
+
+mean trades 346 (range 274-406)  mean win rate 63.4% (range 59.8-67.3)
+pctA mean 47.5  above 95: 0 of 24   (threshold: mean 35-65, at most 2 above 95; decisive)
+pctB mean 53.2  above 95: 1 of 24   (threshold: mean 35-65, at most 2 above 95; supplementary)
+pctC mean 31.9  above 95: 0 of 24   (threshold: mean 35-65, at most 2 above 95; supplementary)
+NOISE CHECK Null A PASSED | Null B PASSED | Null C FAILED

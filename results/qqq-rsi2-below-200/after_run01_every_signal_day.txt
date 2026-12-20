@@ -1,0 +1,2 @@
+every signal day a trade, 2 bp: trades 539  win rate 69.9%  mean +1.139%  PF 2.46  worst -19.29%  open at end 0
+every signal day a trade, 6 bp: trades 539  win rate 69.2%  mean +1.099%  PF 2.39  worst -19.33%  open at end 0

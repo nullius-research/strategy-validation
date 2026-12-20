@@ -1,0 +1,10 @@
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 2009-01-02 to 2019-12-31; signals from 2009-01-02; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 2768  below MA200 422  signal days 123  dropped in trade 71  trades 52  open at end 0
+win rate 65.4% (51.8-76.8), gross 67.3%  winners 34 of 52
+mean net +0.982% (+0.231 to +1.731)
+PF net 2.70 (1.26-7.02), gross 2.76
+worst trade -6.27% (entry 2018-12-17)  best trade +10.90%  lowest daily low -10.56%
+mean duration 2.88 days  time in market 5.4%  drawdown compounded -10.5%  drawdown at $100k per trade 6,267
+buy and hold 2009-01-02 to 2019-12-31: +614.7%  (open of first signal day to last close)
+Null A (random days, shuffled real durations) 5/50/95: -0.223 / +0.201 / +0.613%  -> percentile 99.9  (runs >= rule: 7 of 10000; runs with fewer trades: 0)
+Null B (sequential, same exit; p 0.02005, mean trades 53.4) 5/50/95: -0.167 / +0.181 / +0.490%  -> percentile 100.0  (runs >= rule: 0)

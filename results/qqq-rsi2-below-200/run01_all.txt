@@ -1,0 +1,150 @@
+=== run01/run01_P1.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 539  dropped in trade 326  trades 213  open at end 0
+win rate 63.4% (56.7-69.6), gross 63.8%  winners 135 of 213
+mean net +0.587% (+0.151 to +1.005)
+PF net 1.65 (1.13-2.52), gross 1.68
+worst trade -19.29% (entry 2001-08-30)  best trade +10.90%  lowest daily low -26.09%
+mean duration 3.18 days  time in market 10.0%  drawdown compounded -32.1%  drawdown at $100k per trade 29,370
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+Null A (random days, shuffled real durations) 5/50/95: -0.188 / +0.111 / +0.408%  -> percentile 99.5  (runs >= rule: 50 of 10000; runs with fewer trades: 0)
+Null B (sequential, same exit; p 0.03320, mean trades 210.0) 5/50/95: -0.027 / +0.212 / +0.442%  -> percentile 99.7  (runs >= rule: 26)
+
+=== run01/run01_P2a_1999-2008.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2008-12-31; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 2271  below MA200 1047  signal days 316  dropped in trade 194  trades 122  open at end 0
+win rate 64.8% (55.9-72.7), gross 64.8%  winners 79 of 122
+mean net +0.558% (-0.054 to +1.142)
+PF net 1.59 (0.96-2.91), gross 1.61
+worst trade -19.29% (entry 2001-08-30)  best trade +6.91%  lowest daily low -26.09%
+mean duration 3.34 days  time in market 18.0%  drawdown compounded -32.1%  drawdown at $100k per trade 29,370
+buy and hold 1999-12-21 to 2008-12-31: -65.1%  (open of first signal day to last close)
+Null A (random days, shuffled real durations) 5/50/95: -0.631 / -0.113 / +0.401%  -> percentile 98.5  (runs >= rule: 151 of 10000; runs with fewer trades: 0)
+Null B (sequential, same exit; p 0.06250, mean trades 123.6) 5/50/95: -0.214 / +0.197 / +0.602%  -> percentile 93.0  (runs >= rule: 703)
+
+=== run01/run01_P2b_2009-2019.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 2009-01-02 to 2019-12-31; signals from 2009-01-02; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 2768  below MA200 422  signal days 123  dropped in trade 71  trades 52  open at end 0
+win rate 65.4% (51.8-76.8), gross 67.3%  winners 34 of 52
+mean net +0.982% (+0.231 to +1.731)
+PF net 2.70 (1.26-7.02), gross 2.76
+worst trade -6.27% (entry 2018-12-17)  best trade +10.90%  lowest daily low -10.56%
+mean duration 2.88 days  time in market 5.4%  drawdown compounded -10.5%  drawdown at $100k per trade 6,267
+buy and hold 2009-01-02 to 2019-12-31: +614.7%  (open of first signal day to last close)
+Null A (random days, shuffled real durations) 5/50/95: -0.223 / +0.201 / +0.613%  -> percentile 99.9  (runs >= rule: 7 of 10000; runs with fewer trades: 0)
+Null B (sequential, same exit; p 0.02005, mean trades 53.4) 5/50/95: -0.167 / +0.181 / +0.490%  -> percentile 100.0  (runs >= rule: 0)
+
+=== run01/run01_P2c_2020-2026.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 2020-01-02 to 2026-11-27; signals from 2020-01-02; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 1736  below MA200 346  signal days 100  dropped in trade 61  trades 39  open at end 0
+win rate 56.4% (41.0-70.7), gross 56.4%  winners 22 of 39
+mean net +0.151% (-0.792 to +1.040)
+PF net 1.13 (0.53-2.54), gross 1.15
+worst trade -6.93% (entry 2020-03-13)  best trade +5.01%  lowest daily low -8.57%
+mean duration 3.05 days  time in market 6.9%  drawdown compounded -18.6%  drawdown at $100k per trade 17,997
+buy and hold 2020-01-02 to 2026-11-27: +203.6%  (open of first signal day to last close)
+Null A (random days, shuffled real durations) 5/50/95: -0.438 / +0.207 / +0.835%  -> percentile 44.2  (runs >= rule: 5580 of 10000; runs with fewer trades: 0)
+Null B (sequential, same exit; p 0.02393, mean trades 39.6) 5/50/95: -0.229 / +0.268 / +0.742%  -> percentile 34.4  (runs >= rule: 6560)
+
+=== run01/run01_P3_SPY.txt
+test AB v1.0 | data 1993-01-29 to 2026-11-27 (8516 days, close); period 1993-01-29 to 2026-11-27; signals from 1993-11-11; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 8317  below MA200 2078  signal days 612  dropped in trade 363  trades 249  open at end 0
+win rate 67.9% (61.8-73.4), gross 67.9%  winners 169 of 249
+mean net +0.501% (+0.174 to +0.827)
+PF net 1.71 (1.19-2.57), gross 1.74
+worst trade -12.30% (entry 2001-08-30)  best trade +8.93%  lowest daily low -25.94%
+mean duration 3.16 days  time in market 9.5%  drawdown compounded -22.1%  drawdown at $100k per trade 18,397
+buy and hold 1993-11-11 to 2026-11-27: +1466.3%  (open of first signal day to last close)
+Null A (random days, shuffled real durations) 5/50/95: -0.089 / +0.100 / +0.292%  -> percentile 100.0  (runs >= rule: 2 of 10000; runs with fewer trades: 0)
+Null B (sequential, same exit; p 0.03182, mean trades 248.4) 5/50/95: +0.011 / +0.162 / +0.313%  -> percentile 100.0  (runs >= rule: 2)
+
+=== run01/sens_K1B_cutler.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi cutler; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 686  dropped in trade 388  trades 298  open at end 1
+win rate 65.1% (59.5-70.3), gross 65.4%  winners 194 of 298
+mean net +0.547% (+0.165 to +0.916)
+PF net 1.57 (1.14-2.23), gross 1.60
+worst trade -18.58% (entry 2001-08-29)  best trade +10.90%  lowest daily low -21.15%
+mean duration 2.85 days  time in market 12.5%  drawdown compounded -31.7%  drawdown at $100k per trade 27,876
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_K2B_ema200.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma ema; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1704  signal days 524  dropped in trade 309  trades 215  open at end 0
+win rate 64.7% (58.1-70.7), gross 65.1%  winners 139 of 215
+mean net +0.674% (+0.223 to +1.118)
+PF net 1.77 (1.20-2.73), gross 1.80
+worst trade -19.29% (entry 2001-08-30)  best trade +14.68%  lowest daily low -26.09%
+mean duration 3.10 days  time in market 9.8%  drawdown compounded -32.1%  drawdown at $100k per trade 29,370
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_K3B_first_check_1.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+1; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 539  dropped in trade 333  trades 206  open at end 0
+win rate 64.1% (57.3-70.3), gross 64.6%  winners 132 of 206
+mean net +0.614% (+0.146 to +1.079)
+PF net 1.64 (1.12-2.52), gross 1.66
+worst trade -19.29% (entry 2001-08-30)  best trade +10.90%  lowest daily low -26.09%
+mean duration 3.65 days  time in market 11.1%  drawdown compounded -32.1%  drawdown at $100k per trade 30,846
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_K7B_adjclose.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, adjclose); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1768  signal days 528  dropped in trade 319  trades 209  open at end 0
+win rate 63.6% (56.9-69.9), gross 64.1%  winners 133 of 209
+mean net +0.594% (+0.155 to +1.019)
+PF net 1.66 (1.13-2.54), gross 1.68
+worst trade -19.29% (entry 2001-08-30)  best trade +10.90%  lowest daily low -26.09%
+mean duration 3.17 days  time in market 9.8%  drawdown compounded -32.1%  drawdown at $100k per trade 29,370
+buy and hold 1999-12-21 to 2026-11-27: +808.5%  (open of first signal day to last close)
+
+=== run01/sens_cost_0bp.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+0; costs 0.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 539  dropped in trade 326  trades 213  open at end 0
+win rate 63.8% (57.2-70.0), gross 63.8%  winners 136 of 213
+mean net +0.607% (+0.171 to +1.025)
+PF net 1.68 (1.15-2.57), gross 1.68
+worst trade -19.27% (entry 2001-08-30)  best trade +10.92%  lowest daily low -26.09%
+mean duration 3.18 days  time in market 10.0%  drawdown compounded -31.9%  drawdown at $100k per trade 29,110
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_cost_10bp.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+0; costs 10.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 539  dropped in trade 326  trades 213  open at end 0
+win rate 62.4% (55.8-68.7), gross 63.8%  winners 133 of 213
+mean net +0.507% (+0.071 to +0.925)
+PF net 1.55 (1.06-2.35), gross 1.68
+worst trade -19.37% (entry 2001-08-30)  best trade +10.82%  lowest daily low -26.09%
+mean duration 3.18 days  time in market 10.0%  drawdown compounded -32.7%  drawdown at $100k per trade 30,475
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_cost_6bp.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime below; first check entry+0; costs 6.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 539  dropped in trade 326  trades 213  open at end 0
+win rate 62.9% (56.2-69.1), gross 63.8%  winners 134 of 213
+mean net +0.547% (+0.111 to +0.965)
+PF net 1.60 (1.10-2.43), gross 1.68
+worst trade -19.33% (entry 2001-08-30)  best trade +10.86%  lowest daily low -26.09%
+mean duration 3.18 days  time in market 10.0%  drawdown compounded -32.4%  drawdown at $100k per trade 29,915
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_mirror_above_ma200.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime above; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 833  dropped in trade 433  trades 400  open at end 0
+win rate 64.8% (59.9-69.3), gross 64.8%  winners 259 of 400
+mean net +0.295% (+0.117 to +0.466)
+PF net 1.57 (1.19-2.13), gross 1.62
+worst trade -10.84% (entry 2011-07-28)  best trade +5.17%  lowest daily low -20.10%
+mean duration 2.89 days  time in market 17.1%  drawdown compounded -22.0%  drawdown at $100k per trade 14,115
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+
+=== run01/sens_no_ma_filter.txt
+test AB v1.0 | data 1999-03-10 to 2026-11-27 (6974 days, close); period 1999-03-10 to 2026-11-27; signals from 1999-12-21; rsi wilder; ma sma; regime none; first check entry+0; costs 2.0 bp; runs 10000; seed 38
+funnel: days with MA200 6775  below MA200 1815  signal days 1372  dropped in trade 787  trades 585  open at end 0
+win rate 64.8% (60.8-68.5), gross 64.8%  winners 379 of 585
+mean net +0.369% (+0.182 to +0.558)
+PF net 1.57 (1.24-2.03), gross 1.60
+worst trade -19.29% (entry 2001-08-30)  best trade +6.91%  lowest daily low -26.09%
+mean duration 2.97 days  time in market 25.7%  drawdown compounded -32.1%  drawdown at $100k per trade 29,370
+buy and hold 1999-12-21 to 2026-11-27: +664.7%  (open of first signal day to last close)
+

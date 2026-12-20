@@ -1,0 +1,21 @@
+  ok  Wilder RSI(2) by hand
+  ok  Wilder RSI 0 and 100
+  ok  Cutler RSI(2) and window
+  ok  SMA200 and warm-up
+  ok  EMA200 seed and step
+  ok  signal below (edges excluded)
+  ok  signal above and none
+  ok  exit K3 A: RSI above 50 on entry day
+  ok  exit K3 B: from the day after entry
+  ok  RSI 50 does not exit
+  ok  open at end
+  ok  rule trades [(3, 6, False), (7, 9, False)] dropped 1
+  ok  return open to open minus costs
+  ok  open trade closed at last close
+  ok  lowest low during trade
+  ok  compounded drawdown inside a trade
+  ok  compounded drawdown from new peak
+  ok  Null B prob 1 = rule on every day
+  ok  Null A durations and no overlap
+  ok  Null C only from regime days
+SELFTEST PASSED (20 checks)
