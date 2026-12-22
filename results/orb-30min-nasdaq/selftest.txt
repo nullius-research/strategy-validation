@@ -1,0 +1,9 @@
+OK   tp: got (np.float64(1.0), np.float64(35.0), np.float64(102.5), np.float64(3.5), np.float64(105.125)) expected (1, 35, 102.5, 3.5, 105.125)
+OK   same minute = stop: got (np.float64(1.0), np.float64(35.0), np.float64(102.5), np.float64(3.5), np.float64(99.0)) expected (1, 35, 102.5, 3.5, 99.0)
+OK   exit 16:30: got (np.float64(1.0), np.float64(35.0), np.float64(102.5), np.float64(3.5), np.float64(103.3)) expected (1, 35, 102.5, 3.5, 103.3)
+OK   no breakout: got (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) expected (0, 0, 0.0, 0.0, 0.0)
+OK   signal only on bar close: got (np.float64(1.0), np.float64(50.0), np.float64(101.9), np.float64(2.9), np.float64(101.4)) expected (1, 50, 101.9, 2.9, 101.4)
+OK   gap through stop: got (np.float64(1.0), np.float64(35.0), np.float64(102.5), np.float64(3.5), np.float64(97.0)) expected (1, 35, 102.5, 3.5, 97.0)
+OK   last signal bar 16:25: got (np.float64(1.0), np.float64(415.0), np.float64(102.0), np.float64(3.0), np.float64(101.7)) expected (1, 415, 102.0, 3.0, 101.7)
+OK   range includes 9:59: got (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) expected (0, 0, 0.0, 0.0, 0.0)
+selftest: geslaagd

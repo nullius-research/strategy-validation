@@ -125,6 +125,7 @@ Trade logs and summaries per test, so every number we publish can be checked.
 | Nasdaq 5-minute breakout with a noise band (EMA16 rising, close above the last 8 candles, efficiency ratio above 0.40, close outside the usual move for that time of day, stop 2x ATR, trail 3.5x ATR, flat at 15:55), Nasdaq 100 M1, 2017-2019 and 2020-2026 both decisive, 1,466 trades, against coin-flip direction and random moment; S&P 500 supplementary, MT5 check and a TradingView backtest-only version | [`results/nasdaq-5min-breakout`](results/nasdaq-5min-breakout/) |
 | 5-minute trend scalp on AUD/USD in the London session (SMMA 21/50/200 stacked, engulfing or three-line strike in the trend's direction, RSI above 50 and rising, stop twice the candle, target 2R, one trade a day), minute-by-minute path with spread and commission, 2017-2026 decisive, 2,053 trades, against coin-flip direction and a random candle in the same trend | [`results/trend-scalp-5min`](results/trend-scalp-5min/) |
 | RSI(2) below 20 with QQQ below its 200-day average, sell at the open after RSI(2) closes above 50, QQQ daily, 1999-2026 decisive, 213 trades; SPY 1993-2026 supplementary | [`results/qqq-rsi2-below-200`](results/qqq-rsi2-below-200/) |
+| 30-minute opening range breakout, long only (range 9:30-10:00, first 5-minute close above the high, stop at the range low, target 0.75R, exit 16:30), Nasdaq 100 M1, 2025-2026 decisive, 307 trades; 26 Jul 2021-2024 supplementary | [`results/orb-30min-nasdaq`](results/orb-30min-nasdaq/) |
 
 ## Licence
 

@@ -1,0 +1,26 @@
+set  1: 1130 trades, avg -5.37 pt, pct Null A  26.2
+set  2: 1187 trades, avg -3.46 pt, pct Null A  26.1
+set  3: 1150 trades, avg -2.47 pt, pct Null A  68.4
+set  4: 1174 trades, avg -3.79 pt, pct Null A  32.8
+set  5: 1154 trades, avg -5.06 pt, pct Null A  24.8
+set  6: 1193 trades, avg -2.79 pt, pct Null A  35.9
+set  7: 1177 trades, avg -3.96 pt, pct Null A  18.2
+set  8: 1138 trades, avg -3.19 pt, pct Null A  81.1
+set  9: 1201 trades, avg -1.53 pt, pct Null A  42.4
+set 10: 1169 trades, avg -4.56 pt, pct Null A  28.2
+set 11: 1154 trades, avg -5.66 pt, pct Null A  14.1
+set 12: 1153 trades, avg -5.70 pt, pct Null A   9.7
+set 13: 1195 trades, avg -3.58 pt, pct Null A  45.8
+set 14: 1148 trades, avg -2.76 pt, pct Null A  90.9
+set 15: 1162 trades, avg -4.43 pt, pct Null A  34.2
+set 16: 1210 trades, avg -6.05 pt, pct Null A   0.1
+set 17: 1145 trades, avg -2.74 pt, pct Null A  77.8
+set 18: 1183 trades, avg -4.46 pt, pct Null A   6.2
+set 19: 1153 trades, avg -2.33 pt, pct Null A  81.8
+set 20: 1152 trades, avg -3.29 pt, pct Null A  60.5
+set 21: 1168 trades, avg -3.29 pt, pct Null A  34.1
+set 22: 1171 trades, avg -2.41 pt, pct Null A  63.1
+set 23: 1158 trades, avg -2.68 pt, pct Null A  63.2
+set 24: 1168 trades, avg -2.00 pt, pct Null A  79.5
+mean pct Null A 43.6 (>95: 0, <5: 1)
+ruiscontrole: geslaagd
