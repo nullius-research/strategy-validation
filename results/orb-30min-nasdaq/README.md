@@ -8,7 +8,7 @@ Three results matter more than any single number:
 
 - Without costs our numbers come close to the claim: **57.65% winners, profit factor 1.16, 8.21 points ($164 per NQ contract)** per trade, against 58.43%, 1.22 and $207.
 - After costs the rule made 307 trades in 2025-2026 with **57.33%** winners and **+5.32 points** per trade, but the intervals are wide. Under our pre-set precision rule the win rate and the average trade get **no verdict**: insufficient precision.
-- Random long entries at the same clock time on random days of the same month did almost as well: the rule ranks at **percentile 93.7** against 10,000 control runs. The bar was 95. **Better than chance: falsified.**
+- Against random long entries at the same clock time on random days of the same month, the rule ranks at **percentile 93.7** (10,000 control runs). The random runs lost 6.17 points per trade on average, but 633 runs did as well as the rule or better. The bar was 95. **Better than chance: falsified.**
 
 ## Rule
 
