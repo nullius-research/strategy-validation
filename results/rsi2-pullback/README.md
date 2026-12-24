@@ -148,4 +148,14 @@ Script `rsi2-pullback/rsi2_next_open.py`. Output, trades and checks in `next-ope
 | `run_P1_nasdaq100_2007_2026.txt` | Extra run |
 | `trades_*.csv` | Every trade: entry and exit date, closes, net return, deepest drop inside the trade |
 
+## Overnight financing (added 24 December 2026, supplementary)
+
+This test did not include overnight financing. If you hold the position through a leveraged product such as a CFD, your broker charges you for every night. On average this rule holds for 6.9 nights per trade.
+
+I recalculated the RSI(2) pullback with the US interest rate of each month (Fed funds) plus a broker margin. The average trade goes from +0.548% to +0.469% with a margin of 2.5% a year, and to +0.408% with 5.7%. With the higher margin, the 95% interval includes zero (-0.010% to +0.729%). For the version that trades at the next open the figures are nearly the same, and against random entries that pay the same financing it stays at percentile 99.5 or higher (`financing/next_open_control.txt`). The average reaches zero at a financing rate of about 29% a year.
+
+The margins are my assumption, and dividends are not included. The trades and the original result have not changed.
+
+Calculation: `financing/financing.py`, output in `financing/output.txt`.
+
 This is a measurement of one rule in one period. It is not financial advice or a recommendation to trade. Test it yourself and make your own judgment.

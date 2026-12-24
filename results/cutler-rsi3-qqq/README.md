@@ -104,4 +104,14 @@ No variant brings the profit factor to 2.1. None of the reported readings gives 
 - It measures one reading of the published rule on one data source, with our cost assumption.
 - "Not falsified" means the measurement did not contradict the claim. It does not mean the rule works going forward.
 
+## Overnight financing (added 24 December 2026, supplementary)
+
+This test did not include overnight financing. If you hold the position through a leveraged product such as a CFD, your broker charges you for every night. On average this rule holds for 2.5 nights per trade.
+
+I recalculated the Cutler RSI(3) rule on QQQ with the US interest rate of each month (Fed funds) plus a broker margin. The average trade goes from +0.471% to +0.438% with a margin of 2.5% a year, and to +0.416% with 5.7%. The average reaches zero at a financing rate of about 69% a year.
+
+The margins are my assumption, and dividends are not included. The trades and the original result have not changed.
+
+Calculation: `financing/financing.py`, output in `financing/output.txt`.
+
 This is a measurement of one rule in one period, not a recommendation. Test it yourself and make your own judgment and decision.

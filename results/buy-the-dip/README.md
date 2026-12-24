@@ -59,4 +59,14 @@ After another test showed that a random-entry control can lean towards the rule,
 
 Price indices without dividends; not directly tradable. No financing costs for leveraged products. Eight holding limits times four periods per index were tested, so single high numbers can be luck. Two of the three indices in the report were tested.
 
+## Overnight financing (added 24 December 2026, supplementary)
+
+This test did not include financing costs, as noted under Limitations. If you hold the position through a leveraged product such as a CFD, your broker charges you for every night. On average this rule holds for 2.4 nights per trade.
+
+I recalculated the buy-the-dip rule on the S&P 500 with the US interest rate of each month (Fed funds) plus a broker margin. The average trade goes from +0.411% to +0.381% with a margin of 2.5% a year, and to +0.359% with 5.7%. On the Nasdaq 100 it goes from +0.649% to +0.618% and +0.596%. All periods are taken together here; per period there are fewer trades. The average reaches zero at a financing rate of about 63% a year.
+
+The margins are my assumption, and dividends are not included. The trades and the original result have not changed.
+
+Calculation: `financing/financing.py`, output in `financing/output.txt`.
+
 This is a measurement, not a recommendation. Test it yourself and make your own judgment.

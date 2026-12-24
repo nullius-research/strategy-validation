@@ -107,4 +107,14 @@ Supplementary, descriptive, not in the hypothesis (`rsi3_alone.py`, `rsi3_alone.
 - This is the fourth long-only mean-reversion rule on a US index in this project, after Buy the Dip, RSI(2) pullback and Triple RSI. The results are not independent.
 - Null A leans slightly towards the rule on noise; C5 may be slightly lenient.
 
+## Overnight financing (added 24 December 2026, supplementary)
+
+This test did not include overnight financing. If you hold the position through a leveraged product such as a CFD, your broker charges you for every night. On average this rule holds for 5.1 nights per trade.
+
+I recalculated the RSI(3), EMA and VWAP rule on QQQ with the US interest rate of each month (Fed funds) plus a broker margin. The average trade goes from +0.909% to +0.845% with a margin of 2.5% a year, and to +0.799% with 5.7%. The average reaches zero at a financing rate of about 65% a year.
+
+The margins are my assumption, and dividends are not included. The trades and the original result have not changed.
+
+Calculation: `financing/financing.py`, output in `financing/output.txt`.
+
 This is a measurement of one rule in one period, not a recommendation. Test it yourself and make your own judgment.

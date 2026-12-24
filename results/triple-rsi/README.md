@@ -141,4 +141,14 @@ python triple-rsi/triple_rsi_control.py SPY_yahoo_D1_1993_2026.csv --trades-out 
 python triple-rsi/triple_rsi_control.py GSPC_yahoo_D1_1948_1993.csv --start 1950-01-03
 ```
 
+## Overnight financing (added 24 December 2026, supplementary)
+
+This test did not include overnight financing. If you hold the position through a leveraged product such as a CFD, your broker charges you for every night. On average this rule holds for 7.1 nights per trade.
+
+I recalculated the Triple RSI rule on SPY with the US interest rate of each month (Fed funds) plus a broker margin. The average trade goes from +1.286% to +1.184% with a margin of 2.5% a year, and to +1.122% with 5.7%. There are only 89 trades, and for the years before 1999 I filled in a rate of 5.5%. The average reaches zero at a financing rate of about 66% a year.
+
+The margins are my assumption, and dividends are not included. The trades and the original result have not changed.
+
+Calculation: `financing/financing.py`, output in `financing/output.txt`.
+
 This is a measurement of one rule in two periods. It is not financial advice or a recommendation to trade or not trade any approach. Test it yourself and judge for yourself.

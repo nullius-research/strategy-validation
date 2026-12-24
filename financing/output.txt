@@ -1,0 +1,35 @@
+
+RSI(2) pullback, close: 166 trades, 6.87 nights per trade, zero at 29% a year
+  published            +0.548% (95% +0.129 to +0.877)  PF 2.19
+  Fed funds + 2.50%    +0.469% (95% +0.055 to +0.795)  PF 1.95
+  Fed funds + 5.72%    +0.408% (95% -0.010 to +0.729)  PF 1.79
+
+Cutler RSI(3), QQQ: 573 trades, 2.48 nights per trade, zero at 69% a year
+  published            +0.471% (95% +0.286 to +0.663)  PF 1.85
+  Fed funds + 2.50%    +0.438% (95% +0.246 to +0.627)  PF 1.77
+  Fed funds + 5.72%    +0.416% (95% +0.227 to +0.611)  PF 1.72
+
+RSI(3) + EMA + VWAP, QQQ: 216 trades, 5.13 nights per trade, zero at 65% a year
+  published            +0.909% (95% +0.649 to +1.173)  PF 3.43
+  Fed funds + 2.50%    +0.845% (95% +0.578 to +1.111)  PF 3.10
+  Fed funds + 5.72%    +0.799% (95% +0.529 to +1.065)  PF 2.89
+
+Triple RSI, SPY: 89 trades, 7.11 nights per trade, zero at 66% a year
+  published            +1.286% (95% +0.902 to +1.655)  PF 6.08
+  Fed funds + 2.50%    +1.184% (95% +0.791 to +1.558)  PF 5.21
+  Fed funds + 5.72%    +1.122% (95% +0.705 to +1.500)  PF 4.76
+
+RSI(2) below the 200-day, QQQ: 213 trades, 4.56 nights per trade, zero at 47% a year
+  published            +0.587% (95% +0.146 to +1.004)  PF 1.65
+  Fed funds + 2.50%    +0.526% (95% +0.080 to +0.944)  PF 1.57
+  Fed funds + 5.72%    +0.486% (95% +0.044 to +0.906)  PF 1.51
+
+Buy the dip, S&P 500: 349 trades, 2.39 nights per trade, zero at 63% a year
+  published            +0.411% (95% +0.260 to +0.560)  PF 2.36
+  Fed funds + 2.50%    +0.381% (95% +0.228 to +0.536)  PF 2.21
+  Fed funds + 5.72%    +0.359% (95% +0.204 to +0.513)  PF 2.11
+
+Buy the dip, Nasdaq 100: 346 trades, 2.46 nights per trade, zero at 96% a year
+  published            +0.649% (95% +0.399 to +0.903)  PF 2.33
+  Fed funds + 2.50%    +0.618% (95% +0.367 to +0.872)  PF 2.23
+  Fed funds + 5.72%    +0.596% (95% +0.335 to +0.853)  PF 2.16

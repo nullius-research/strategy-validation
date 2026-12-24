@@ -1,0 +1,4 @@
+no financing 166 mean +0.551 Null A median +0.248 percentile 100.0
+Fed funds + 2.50% 166 mean +0.469 Null A median +0.193 percentile 99.8
+Fed funds + 5.72% 166 mean +0.408 Null A median +0.151 percentile 99.5
+fixed 9.60% 166 mean +0.367 Null A median +0.122 percentile 99.1
