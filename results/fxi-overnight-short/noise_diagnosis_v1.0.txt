@@ -1,0 +1,3 @@
+Null A: gem pct 52.6, boven 95 7.0%, onder 5 2.5%
+Null B maand: gem pct 93.7, boven 95 68.0%, onder 5 0.0%
+Null B rsi>50: gem pct 51.7, boven 95 6.5%, onder 5 4.5%

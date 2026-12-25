@@ -1,0 +1,6 @@
+signalen naloop 753 script 753 verschil []
+2022-05-31 naloop -0.604972%  script -0.604972% gelijk
+2022-05-03 naloop +2.085635%  script +2.085635% gelijk
+2019-02-25 naloop +1.159467%  script +1.159467% gelijk
+2015-04-02 naloop -0.346614%  script -0.346614% gelijk
+2006-01-27 naloop -0.554741%  script -0.554741% gelijk

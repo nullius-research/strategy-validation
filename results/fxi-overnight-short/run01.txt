@@ -1,0 +1,56 @@
+Test AD run 01, data FXI_yahoo_D1_20041008_20261224.csv, P = 2005-10-05 tot 2026-12-23 (signaaldagen), kosten 4.0 bp
+
+CONTROLEGROEP EERST
+Null A (willekeurige nachten, 10000 runs, seed 44): gemiddeld -0.0536%, p5 -0.1425%, p95 +0.0353%
+Null B (RSI(2) boven 50, 10000 runs, seed 45): gemiddeld -0.0019%, p5 -0.0791%, p95 +0.0743%
+
+REGEL
+trades 753 (claim 765)
+winrate 49.93% (95%: 46.37 tot 53.50)
+gemiddeld netto per trade +0.0466% (95%: -0.0463% tot +0.1371%, breedte 0.183 pp)
+profit factor 1.108 (95%: 0.902 tot 1.355, breedte 0.453) (claim 1.2)
+eindvermogen 133,452 (claim 177,139), diepste daling -17.7%
+percentiel tegen Null A 96.9, tegen Null B 85.1
+
+OORDEEL
+C1 (verdient geld): onvoldoende precisie
+C2 (PF 1,2): onvoldoende precisie
+C3 (beter dan toeval, Null A): niet gefalsifieerd
+
+KOSTENGEVOELIGHEID (Wilder)
+   0 bp: gem +0.0866%, PF 1.211, winrate 50.7%, eindvermogen 180,330, pct Null A 96.9
+   2 bp: gem +0.0666%, PF 1.159, winrate 50.6%, eindvermogen 155,132, pct Null A 96.9
+   4 bp: gem +0.0466%, PF 1.108, winrate 49.9%, eindvermogen 133,452, pct Null A 96.9
+   8 bp: gem +0.0066%, PF 1.015, winrate 48.9%, eindvermogen 98,748, pct Null A 96.9
+  12 bp: gem -0.0334%, PF 0.929, winrate 48.2%, eindvermogen 73,060, pct Null A 96.9
+
+K1 B (Cutler-RSI, aanvullend): trades 1511, gem -0.0114%, PF 0.977, winrate 48.9%, pct Null A 89.3, pct Null B 64.0
+
+trades over een ex-dividenddatum: 6; dividend als deel van het totaal: 5.931 procentpunt opgeteld
+
+PER JAAR
+  2005:  12 trades, gem -0.0658%, winrate  25.0%, som -0.79%
+  2006:  63 trades, gem -0.2074%, winrate  33.3%, som -13.07%
+  2007:  47 trades, gem +0.1951%, winrate  55.3%, som +9.17%
+  2008:  14 trades, gem +0.2905%, winrate  64.3%, som +4.07%
+  2009:  37 trades, gem +0.1739%, winrate  51.4%, som +6.43%
+  2010:  37 trades, gem +0.1555%, winrate  56.8%, som +5.75%
+  2011:  28 trades, gem -0.0256%, winrate  50.0%, som -0.72%
+  2012:  43 trades, gem +0.1138%, winrate  53.5%, som +4.89%
+  2013:  30 trades, gem -0.0437%, winrate  53.3%, som -1.31%
+  2014:  33 trades, gem -0.1062%, winrate  36.4%, som -3.50%
+  2015:  25 trades, gem +0.1984%, winrate  56.0%, som +4.96%
+  2016:  38 trades, gem +0.1897%, winrate  50.0%, som +7.21%
+  2017:  47 trades, gem -0.0451%, winrate  51.1%, som -2.12%
+  2018:  41 trades, gem -0.0731%, winrate  41.5%, som -3.00%
+  2019:  39 trades, gem -0.0300%, winrate  48.7%, som -1.17%
+  2020:  37 trades, gem -0.1218%, winrate  56.8%, som -4.50%
+  2021:  27 trades, gem +0.0540%, winrate  59.3%, som +1.46%
+  2022:  21 trades, gem +0.2802%, winrate  66.7%, som +5.88%
+  2023:  25 trades, gem +0.1495%, winrate  52.0%, som +3.74%
+  2024:  34 trades, gem +0.3798%, winrate  55.9%, som +12.91%
+  2025:  38 trades, gem +0.0074%, winrate  50.0%, som +0.28%
+  2026:  37 trades, gem -0.0409%, winrate  45.9%, som -1.51%
+
+eerste helft: 376 trades, gem +0.0444%, PF 1.104
+tweede helft: 377 trades, gem +0.0487%, PF 1.113

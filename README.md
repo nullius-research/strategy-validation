@@ -126,6 +126,7 @@ Trade logs and summaries per test, so every number we publish can be checked.
 | 5-minute trend scalp on AUD/USD in the London session (SMMA 21/50/200 stacked, engulfing or three-line strike in the trend's direction, RSI above 50 and rising, stop twice the candle, target 2R, one trade a day), minute-by-minute path with spread and commission, 2017-2026 decisive, 2,053 trades, against coin-flip direction and a random candle in the same trend | [`results/trend-scalp-5min`](results/trend-scalp-5min/) |
 | RSI(2) below 20 with QQQ below its 200-day average, sell at the open after RSI(2) closes above 50, QQQ daily, 1999-2026 decisive, 213 trades; SPY 1993-2026 supplementary | [`results/qqq-rsi2-below-200`](results/qqq-rsi2-below-200/) |
 | 30-minute opening range breakout, long only (range 9:30-10:00, first 5-minute close above the high, stop at the range low, target 0.75R, exit 16:30), Nasdaq 100 M1, 2025-2026 decisive, 307 trades; 26 Jul 2021-2024 supplementary | [`results/orb-30min-nasdaq`](results/orb-30min-nasdaq/) |
+| RSI(2) above 90, short a China large-cap ETF (FXI) at the close and cover at the next open, dividends paid by the short, FXI daily, 2005-2026 decisive, 753 trades, against random nights and nights after an up day | [`results/fxi-overnight-short`](results/fxi-overnight-short/) |
 
 ## Licence
 
