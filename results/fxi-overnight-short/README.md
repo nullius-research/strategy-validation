@@ -76,6 +76,20 @@ Null A (seed 44): 753 random nights from the period, without replacement, short 
 - 10 of 22 calendar years had a negative mean. First and second half of the trades: PF 1.104 and 1.113.
 - Independent check (`independent_check.txt`): a separate implementation with pandas gives the same 753 signal days; 5 random trades equal to 6 decimals.
 
+## Note: overnight financing (added after run 1, 26 December 2026)
+
+Since 24 December 2026 our hypothesis template counts the cost of holding a position overnight in every test that holds positions overnight (calendar nights x yearly rate / 365; decisive Fed funds + 2.5%, sensitivity + 5.7%). This test's hypothesis was fixed without that rule. Recalculated afterwards (`fxi-overnight-short/after_run01_financing.py`, output `after_run01_financing.txt`), with the same random nights for Null A (seed 44), 1.47 calendar nights per trade:
+
+| Reading for a short | Mean per trade | PF | Percentile Null A |
+|---|---|---|---|
+| None (run 1) | +0.0466% | 1.108 | 96.9 |
+| Short pays margin − Fed funds, margin 2.5% (usual CFD convention) | +0.0443% | 1.103 | 96.9 |
+| Same, margin 5.7% | +0.0315% | 1.072 | 96.9 |
+| Short pays Fed funds + 2.5% (strictest reading of the template) | +0.0287% | 1.065 | 96.8 |
+| Same, + 5.7% | +0.0158% | 1.035 | 96.7 |
+
+No verdict changes: the intervals stay too wide for C1 and C2, and C3 stays above percentile 95.
+
 ## Files
 
 | File | What |
@@ -85,6 +99,7 @@ Null A (seed 44): 753 random nights from the period, without replacement, short 
 | `data_check.txt` | Data check on prices only |
 | `run01.txt`, `trades_run01.csv` | Run 1: all numbers and every trade (signal date, close, exit date, open, dividend, gross and net return) |
 | `independent_check.txt` | Separate implementation, same trades |
+| `after_run01_financing.txt` | Overnight financing, added after run 1 (see the note) |
 
 Reproduce: `python fxi_overnight.py selftest`, `python fxi_overnight.py noise`, `python fxi_overnight.py datacheck FXI.csv`, `python fxi_overnight.py run FXI.csv out`.
 

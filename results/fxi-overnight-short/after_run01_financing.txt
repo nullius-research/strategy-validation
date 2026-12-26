@@ -1,0 +1,5 @@
+run 01 zonder financiering: 753 trades, gem +0.0466%, nachten per trade 1.47 (alle nachten 1.45)
+A opslag - FF, opslag 2.5%: gem +0.0443% (95%: -0.0485 tot +0.1350), PF 1.103, Null A gem -0.0561%, percentiel 96.9
+A opslag - FF, opslag 5.7%: gem +0.0315% (95%: -0.0616 tot +0.1223), PF 1.072, Null A gem -0.0689%, percentiel 96.9
+B FF + opslag, opslag 2.5%: gem +0.0287% (95%: -0.0642 tot +0.1192), PF 1.065, Null A gem -0.0709%, percentiel 96.8
+B FF + opslag, opslag 5.7%: gem +0.0158% (95%: -0.0773 tot +0.1064), PF 1.035, Null A gem -0.0836%, percentiel 96.7
