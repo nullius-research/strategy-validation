@@ -1,0 +1,5 @@
+Null A: mean percentile 47.0, above 95 in 1.5% of markets, ok
+Null B average: mean percentile 46.8, above 95 in 8.0% of markets, ok
+Null B drawdown: mean percentile 48.9, above 95 in 3.0% of markets, ok
+trades per market 1081 with band, 2269 without; average net -3.11 and -2.94 pt
+noise check: passed

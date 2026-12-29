@@ -127,6 +127,7 @@ Trade logs and summaries per test, so every number we publish can be checked.
 | RSI(2) below 20 with QQQ below its 200-day average, sell at the open after RSI(2) closes above 50, QQQ daily, 1999-2026 decisive, 213 trades; SPY 1993-2026 supplementary | [`results/qqq-rsi2-below-200`](results/qqq-rsi2-below-200/) |
 | 30-minute opening range breakout, long only (range 9:30-10:00, first 5-minute close above the high, stop at the range low, target 0.75R, exit 16:30), Nasdaq 100 M1, 2025-2026 decisive, 307 trades; 26 Jul 2021-2024 supplementary | [`results/orb-30min-nasdaq`](results/orb-30min-nasdaq/) |
 | RSI(2) above 90, short a China large-cap ETF (FXI) at the close and cover at the next open, dividends paid by the short, FXI daily, 2005-2026 decisive, 753 trades, against random nights and nights after an up day | [`results/fxi-overnight-short`](results/fxi-overnight-short/) |
+| 15-minute opening range breakout with a noise band as filter (range 9:30-9:45, 15-minute close outside range and band, stop on the other side, target 1.75R, exit 15:55), Nasdaq 100 M1, long and short, 1,140 trades 2019-2026 and 306 trades 2017-2019, both decisive | [`results/orb-15min-nasdaq`](results/orb-15min-nasdaq/) |
 
 ## Licence
 

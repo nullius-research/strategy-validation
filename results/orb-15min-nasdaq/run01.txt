@@ -1,0 +1,62 @@
+test AE, hypothesis v1.1, run 01
+
+=== P1 2017-04-04 to 2019-05-29 (decisive)
+CONTROL Null A mean -2.13 pt, p95 +2.46
+CONTROL Null B mean -1.98 pt, p95 +0.85; drawdown median 1098 pt, p5 568 pt
+RULE: 306 trades | 49.67% (44.11 to 55.24) | PF 1.132 (0.837 to 1.526) | +2.40 pt (-3.33 to +8.27) | +0.046 R | total +735 pt = $+1470 per MNQ | max drawdown 430 pt = $859
+  C1 win rate: insufficient precision (upper bound 55.244, claim 54.1, width 11.134, limit 10.0)
+  C2 profit factor: insufficient precision (upper bound 1.526, claim 1.24, width 0.690, limit 0.4)
+  C3 average: falsified (upper bound 8.271, claim 10.48, width 11.603, limit 15.0)
+  C4 against Null A: falsified (percentile 94.79)
+  C5 average against Null B: not falsified (percentile 99.42)
+  C6 drawdown against Null B: not falsified (percentile 99.45)
+supplementary, not decisive
+drawdown Null B unscaled: median 974 pt, percentile 98.15; scale k 1.247
+no band: 659 trades | 40.36% (36.68 to 44.16) | PF 0.884 (0.721 to 1.082) | -1.96 pt (-5.10 to +1.27) | -0.104 R | total -1292 pt = $-2585 per MNQ | max drawdown 1374 pt = $2748
+slippage 0: 306 trades | 51.96% (46.37 to 57.50) | PF 1.256 (0.932 to 1.696) | +4.40 pt (-1.33 to +10.27) | +0.095 R | total +1347 pt = $+2694 per MNQ | max drawdown 354 pt = $707
+slippage 2: 306 trades | 47.06% (41.54 to 52.65) | PF 1.021 (0.753 to 1.376) | +0.40 pt (-5.33 to +6.27) | -0.003 R | total +123 pt = $+246 per MNQ | max drawdown 568 pt = $1135
+maker costs: 306 trades | 51.96% (46.37 to 57.50) | PF 1.230 (0.911 to 1.659) | +3.99 pt (-1.75 to +9.88) | +0.085 R | total +1222 pt = $+2443 per MNQ | max drawdown 369 pt = $738
+no band, maker costs: 659 trades | 42.03% (38.32 to 45.84) | PF 0.977 (0.798 to 1.196) | -0.36 pt (-3.50 to +2.87) | -0.046 R | total -240 pt = $-480 per MNQ | max drawdown 962 pt = $1925
+no costs: 306 trades | 53.27% (47.67 to 58.78) | PF 1.324 (0.983 to 1.788) | +5.41 pt (-0.33 to +11.28) | +0.119 R | total +1654 pt = $+3309 per MNQ | max drawdown 322 pt = $645
+long: 163 trades | 53.99% (46.33 to 61.46) | PF 1.085 (0.714 to 1.639) | +1.26 pt (-5.09 to +7.68) | +0.031 R | total +205 pt = $+411 per MNQ | max drawdown 629 pt = $1258
+short: 143 trades | 44.76% (36.85 to 52.94) | PF 1.169 (0.765 to 1.768) | +3.70 pt (-6.05 to +13.72) | +0.063 R | total +530 pt = $+1059 per MNQ | max drawdown 428 pt = $856
+without best 5%: total -1235 pt
+exits: stop 23.9%, target 10.1%, 15:55 66.0%
+average win +41.4, loss -36.3, median stop 45.3 pt
+year | trades | win% | net pt | $ per MNQ | $ maker costs
+2017 | 97 | 49.5 | -28 | -55 | +252
+2018 | 151 | 51.0 | +767 | +1533 | +2017
+2019 | 58 | 46.6 | -4 | -8 | +175
+
+=== P2 2019-05-30 to 2026-11-27 (decisive)
+CONTROL Null A mean -3.38 pt, p95 +2.63
+CONTROL Null B mean +4.68 pt, p95 +8.84; drawdown median 3036 pt, p5 1898 pt
+RULE: 1140 trades | 53.33% (50.43 to 56.21) | PF 1.183 (1.015 to 1.379) | +8.24 pt (+0.72 to +15.95) | +0.054 R | total +9394 pt = $+18789 per MNQ | max drawdown 1699 pt = $3399
+  C1 win rate: not falsified (upper bound 56.213, claim 54.1, width 5.782, limit 10.0)
+  C2 profit factor: not falsified (upper bound 1.379, claim 1.24, width 0.364, limit 0.4)
+  C3 average: insufficient precision (upper bound 15.952, claim 10.48, width 15.230, limit 15.0)
+  C4 against Null A: not falsified (percentile 99.93)
+  C5 average against Null B: falsified (percentile 91.92)
+  C6 drawdown against Null B: not falsified (percentile 98.20)
+supplementary, not decisive
+drawdown Null B unscaled: median 2809 pt, percentile 96.23; scale k 1.092
+no band: 2351 trades | 48.66% (46.64 to 50.68) | PF 1.109 (0.997 to 1.233) | +4.75 pt (-0.15 to +9.74) | +0.035 R | total +11169 pt = $+22337 per MNQ | max drawdown 4162 pt = $8325
+slippage 0: 1140 trades | 54.12% (51.22 to 57.00) | PF 1.232 (1.058 to 1.436) | +10.24 pt (+2.72 to +17.95) | +0.071 R | total +11674 pt = $+23349 per MNQ | max drawdown 1639 pt = $3279
+slippage 2: 1140 trades | 52.37% (49.47 to 55.25) | PF 1.136 (0.974 to 1.326) | +6.24 pt (-1.28 to +13.95) | +0.037 R | total +7114 pt = $+14229 per MNQ | max drawdown 1759 pt = $3519
+maker costs: 1140 trades | 53.77% (50.87 to 56.65) | PF 1.220 (1.047 to 1.422) | +9.76 pt (+2.23 to +17.48) | +0.067 R | total +11129 pt = $+22258 per MNQ | max drawdown 1655 pt = $3309
+no band, maker costs: 2351 trades | 49.13% (47.11 to 51.15) | PF 1.146 (1.031 to 1.275) | +6.29 pt (+1.39 to +11.28) | +0.055 R | total +14778 pt = $+29556 per MNQ | max drawdown 3975 pt = $7949
+no costs: 1140 trades | 54.39% (51.48 to 57.26) | PF 1.256 (1.078 to 1.464) | +11.18 pt (+3.66 to +18.90) | +0.080 R | total +12750 pt = $+25500 per MNQ | max drawdown 1611 pt = $3223
+long: 593 trades | 57.50% (53.49 to 61.42) | PF 1.180 (0.963 to 1.465) | +7.22 pt (-1.67 to +16.36) | +0.072 R | total +4282 pt = $+8564 per MNQ | max drawdown 1403 pt = $2806
+short: 547 trades | 48.81% (44.65 to 52.99) | PF 1.186 (0.945 to 1.477) | +9.35 pt (-2.98 to +21.90) | +0.034 R | total +5112 pt = $+10225 per MNQ | max drawdown 1919 pt = $3839
+without best 5%: total -9030 pt
+exits: stop 24.0%, target 7.2%, 15:55 68.8%
+average win +99.9, loss -96.5, median stop 136.9 pt
+year | trades | win% | net pt | $ per MNQ | $ maker costs
+2019 | 84 | 50.0 | -14 | -28 | +236
+2020 | 150 | 47.3 | -355 | -709 | -203
+2021 | 153 | 56.9 | +991 | +1982 | +2469
+2022 | 173 | 57.8 | +3656 | +7312 | +7861
+2023 | 157 | 53.5 | -128 | -257 | +237
+2024 | 145 | 56.6 | +2130 | +4260 | +4617
+2025 | 139 | 51.1 | +1087 | +2174 | +2579
+2026 | 139 | 51.1 | +2027 | +4053 | +4462
