@@ -1,0 +1,26 @@
+set  0  trades 1423  winrate  34.5  percentile Null A  43.8
+set  1  trades 1359  winrate  35.8  percentile Null A  87.3
+set  2  trades 1391  winrate  34.1  percentile Null A  40.6
+set  3  trades 1435  winrate  32.9  percentile Null A  20.7
+set  4  trades 1469  winrate  33.0  percentile Null A  22.9
+set  5  trades 1385  winrate  34.7  percentile Null A  70.6
+set  6  trades 1406  winrate  35.7  percentile Null A  85.8
+set  7  trades 1423  winrate  33.5  percentile Null A  30.9
+set  8  trades 1401  winrate  34.8  percentile Null A  59.5
+set  9  trades 1430  winrate  34.7  percentile Null A  63.9
+set 10  trades 1450  winrate  31.7  percentile Null A   1.4
+set 11  trades 1421  winrate  35.4  percentile Null A  80.5
+set 12  trades 1387  winrate  35.0  percentile Null A  63.6
+set 13  trades 1393  winrate  35.0  percentile Null A  77.5
+set 14  trades 1409  winrate  32.1  percentile Null A   7.5
+set 15  trades 1380  winrate  33.3  percentile Null A  17.2
+set 16  trades 1428  winrate  37.0  percentile Null A  97.5
+set 17  trades 1437  winrate  33.1  percentile Null A  22.2
+set 18  trades 1455  winrate  33.5  percentile Null A  27.4
+set 19  trades 1346  winrate  34.0  percentile Null A  46.3
+set 20  trades 1460  winrate  33.6  percentile Null A  36.4
+set 21  trades 1375  winrate  32.3  percentile Null A   7.8
+set 22  trades 1430  winrate  35.5  percentile Null A  84.2
+set 23  trades 1391  winrate  33.6  percentile Null A  29.7
+mean percentile 46.9, above 95: 1 of 24
+NOISE CHECK PASSED

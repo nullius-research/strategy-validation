@@ -1,0 +1,5 @@
+2019-03-21 14:30:00 dir -1 signal ok True exit bar 3810 vs 3810 netR -1.0817 vs -1.0817
+2022-10-07 13:30:00 dir -1 signal ok True exit bar 66063 vs 66063 netR 1.9268 vs 1.9268
+2024-05-13 07:30:00 dir 1 signal ok True exit bar 93961 vs 93961 netR -1.0968 vs -1.0968
+2025-05-01 04:00:00 dir 1 signal ok True exit bar 110865 vs 110865 netR 1.8531 vs 1.8531
+2025-05-11 12:30:00 dir 1 signal ok True exit bar 111370 vs 111370 netR -1.1396 vs -1.1396
